@@ -4,7 +4,7 @@ EEAR.add({
   teoria: `
 <h3>Princípios</h3>
 <ul>
-<li>Propagação retilínea (explica sombra, penumbra, eclipses e a câmara escura).</li>
+<li>Propagação retilínea em meios homogêneos, transparentes e isotrópicos (explica sombra, penumbra, eclipses e a câmara escura).</li>
 <li>Independência dos raios e reversibilidade.</li>
 </ul>
 <div class="f">Câmara escura: o/i = p/p'   (objeto/imagem = distância do objeto/profundidade da câmara)</div>
@@ -12,22 +12,25 @@ EEAR.add({
 <ul>
 <li>Ângulo de incidência = ângulo de reflexão (medidos em relação à normal).</li>
 <li>Imagem no espelho plano: virtual, direita, mesmo tamanho, simétrica (à mesma distância atrás do espelho) e enantiomorfa (troca direita e esquerda).</li>
-<li>Espelho que se afasta d: a imagem se afasta 2d do objeto. Espelho que gira α: o raio refletido gira 2α.</li>
+<li>Com objeto fixo, espelho que se afasta d na direção normal ao seu plano: a imagem se afasta 2d do objeto. Com raio incidente fixo, se o espelho gira α no plano de incidência, o raio refletido gira 2α.</li>
 </ul>
-<div class="f">Dois espelhos planos com ângulo α: n = 360°/α − 1 imagens</div>
+<div class="f">Dois espelhos planos com ângulo α, faces refletoras voltadas uma para a outra e 360°/α inteiro par: n = 360°/α − 1 imagens</div>
+<p>A fórmula acima não é universal: fora do caso indicado, é preciso analisar o ângulo e a posição do objeto entre os espelhos.</p>
 <h3>Espelhos esféricos</h3>
+<p>Use as equações de Gauss para raios próximos do eixo principal e pouco inclinados em relação a ele. Nas classificações abaixo, o objeto é real (p &gt; 0).</p>
 <div class="f">f = R/2     1/f = 1/p + 1/p'     A = i/o = −p'/p<br>Côncavo: f &gt; 0     Convexo: f &lt; 0     p' &gt; 0: imagem real; p' &lt; 0: virtual</div>
 <ul>
 <li><b>Convexo</b>: imagem sempre virtual, direita e menor (retrovisores, espelhos de segurança).</li>
 <li><b>Côncavo</b>: objeto além do centro → real, invertida, menor; no centro → real, invertida, igual; entre C e F → real, invertida, maior; no foco → imprópria; entre F e o espelho → virtual, direita, maior (espelho de maquiagem).</li>
 </ul>
 <h3>Refração</h3>
-<div class="f">Índice de refração: n = c/v   (c = 3 × 10⁸ m/s, n ≥ 1)<br>Lei de Snell: n₁·sen θ₁ = n₂·sen θ₂<br>Ângulo limite: sen L = n<sub>menor</sub>/n<sub>maior</sub></div>
+<div class="f">Índice de refração: n = c/v   (c = 3 × 10⁸ m/s, n ≥ 1)<br>Lei de Snell: n₁·sen θ₁ = n₂·sen θ₂ (ângulos com a normal)<br>Ângulo limite: sen L = n<sub>menor</sub>/n<sub>maior</sub></div>
 <ul>
-<li>Ao passar para um meio mais refringente (n maior), a luz se aproxima da normal e fica mais lenta.</li>
+<li>Ao passar para um meio mais refringente (n maior), a luz fica mais lenta e, em incidência oblíqua, aproxima-se da normal. Na incidência normal, não há desvio.</li>
 <li><b>Reflexão total</b>: a luz vai do meio mais refringente para o menos refringente, com ângulo de incidência maior que o limite (fibra óptica, brilho do diamante).</li>
 </ul>
 <h3>Lentes</h3>
+<p>Considere lentes delgadas, raios paraxiais e objetos reais nas classificações a seguir.</p>
 <div class="f">Mesmas equações: 1/f = 1/p + 1/p'   A = −p'/p<br>Vergência: V = 1/f   (f em metros; unidade: dioptria, "grau")<br>Convergente: f &gt; 0     Divergente: f &lt; 0</div>
 <p>Lente divergente dá sempre imagem virtual, direita e menor. A convergente se comporta como o espelho côncavo.</p>
 <h3>Olho humano</h3>
@@ -56,9 +59,9 @@ EEAR.add({
   ],
   fc: [
     ['Imagem no espelho plano', 'Virtual, direita, mesmo tamanho, simétrica.'],
-    ['Imagens entre dois espelhos', 'n = 360°/α − 1'],
+    ['Imagens entre dois espelhos', 'n = 360°/α − 1 quando 360°/α é inteiro par, com faces refletoras voltadas entre si.'],
     ['Equação de Gauss', '1/f = 1/p + 1/p\''],
-    ['Espelho convexo', 'Imagem sempre virtual, direita e menor.'],
+    ['Espelho convexo', 'Para objeto real: imagem virtual, direita e menor.'],
     ['Índice de refração', 'n = c/v'],
     ['Lei de Snell', 'n₁ sen θ₁ = n₂ sen θ₂'],
     ['Condição de reflexão total', 'Do meio mais refringente para o menos, ângulo > limite.'],
@@ -70,28 +73,30 @@ EEAR.add({
   id: 'FIS15', m: 'fis', n: 15, t: 'Eletrostática', peso: 3, h: 3,
   teoria: `
 <h3>Carga elétrica</h3>
+<p>Em Q = n·e, n é um inteiro com sinal; para contar elétrons transferidos, use |Q|/e. Nos exemplos, use k = 9 × 10⁹ N·m²/C² e cargas puntiformes no vácuo.</p>
 <div class="f">Q = n · e     e = 1,6 × 10⁻¹⁹ C<br>μC = 10⁻⁶ C     nC = 10⁻⁹ C</div>
 <p>Cargas de mesmo sinal se repelem; de sinais opostos se atraem. A carga total de um sistema isolado se conserva. Corpo positivo perdeu elétrons; negativo ganhou.</p>
 <h3>Processos de eletrização</h3>
 <ul>
-<li><b>Atrito</b>: os corpos ficam com cargas de mesmo módulo e sinais opostos.</li>
-<li><b>Contato</b>: os corpos ficam com cargas de mesmo sinal. Esferas idênticas dividem igualmente a soma: (+6 μC) e (−2 μC) → +2 μC cada.</li>
-<li><b>Indução</b>: aproxima-se um indutor; ligando o induzido à terra e depois desligando, ele fica com carga de sinal <b>oposto</b> ao do indutor.</li>
+<li><b>Atrito</b>: dois corpos inicialmente neutros e isolados do exterior ficam com cargas de mesmo módulo e sinais opostos.</li>
+<li><b>Contato</b>: esferas condutoras idênticas, isoladas do exterior e sem influência de outros corpos, dividem igualmente a carga total; ficam com mesmo sinal ou ambas neutras se a soma for zero. Ex.: (+6 μC) e (−2 μC) → +2 μC cada.</li>
+<li><b>Indução</b>: aproxima-se o indutor de um condutor neutro sem contato, liga-se o condutor à terra e desfaz-se o aterramento mantendo o indutor próximo. Só depois se afasta o indutor: o induzido fica com carga de sinal <b>oposto</b> ao dele.</li>
 </ul>
 <h3>Lei de Coulomb</h3>
 <div class="f">F = k·|Q·q|/d²     k = 9 × 10⁹ N·m²/C²  (no vácuo)</div>
 <p>Dobrando a distância, a força cai para 1/4; triplicando, para 1/9.</p>
 <h3>Campo elétrico</h3>
-<div class="f">E = F/q     Carga puntiforme: E = k·|Q|/d²   (N/C)</div>
+<div class="f">Força elétrica: F = q·E (relação vetorial); módulos: E = |F|/|q|<br>Carga puntiforme: E = k·|Q|/d²   (N/C)</div>
 <p>As linhas de campo <b>saem</b> das cargas positivas e <b>chegam</b> nas negativas. Carga positiva sofre força no sentido do campo; negativa, no sentido oposto.</p>
 <h3>Potencial e trabalho</h3>
-<div class="f">Potencial: V = k·Q/d   (escalar, com sinal; volt = J/C)<br>Trabalho da força elétrica: τ<sub>AB</sub> = q·(V<sub>A</sub> − V<sub>B</sub>)<br>Campo uniforme: U = E·d</div>
+<div class="f">Potencial de carga puntiforme: V = k·Q/d   (zero no infinito; escalar, com sinal; volt = J/C)<br>Trabalho da força elétrica: τ<sub>AB</sub> = q·(V<sub>A</sub> − V<sub>B</sub>)<br>Campo uniforme: |U| = E·d (d na direção do campo); o potencial diminui no sentido do campo</div>
 <h3>Condutores em equilíbrio</h3>
 <ul>
-<li>As cargas ficam na superfície externa e o campo no interior é nulo (gaiola de Faraday: por isso é seguro ficar dentro do carro durante uma tempestade).</li>
+<li>O campo no material condutor é nulo. Sem cargas em cavidades, o excesso de carga fica na superfície externa e o campo nas cavidades também é nulo (blindagem eletrostática, como na carroceria metálica fechada de um carro).</li>
 <li>Poder das pontas: a carga se concentra nas regiões pontiagudas (para-raios).</li>
 </ul>
 <h3>Capacitores</h3>
+<p>Para um capacitor ideal de capacitância constante, Q é o módulo da carga em uma armadura e U é o módulo da tensão entre elas.</p>
 <div class="f">C = Q/U   (farad)     Energia: E = Q·U/2 = C·U²/2</div>
 <p class="dica">Coulomb e campo têm d²; potencial tem d. Trocar um pelo outro é o erro mais comum do tema.</p>`,
   ex: [
@@ -104,22 +109,22 @@ EEAR.add({
     ['Duas cargas de 2 μC e 3 μC estão a 0,3 m no vácuo (k = 9 × 10⁹). A força entre elas é', ['0,06 N', '0,6 N', '6 N', '0,18 N'], 1, 'F = 9×10⁹ · 6×10⁻¹² / 0,09 = 0,6 N.'],
     ['Se a distância entre duas cargas triplicar, a força elétrica entre elas', ['triplica.', 'fica 9 vezes menor.', 'fica 3 vezes menor.', 'fica 9 vezes maior.'], 1, 'F ∝ 1/d²: 1/3² = 1/9.'],
     ['Duas esferas condutoras idênticas, com +6 μC e −2 μC, são colocadas em contato e separadas. Cada uma fica com', ['+4 μC', '+2 μC', '+3 μC e −1 μC', '−2 μC'], 1, '(6 − 2)/2 = +2 μC.'],
-    ['Na eletrização por atrito, os corpos adquirem cargas', ['de mesmo sinal.', 'de sinais opostos e mesmo módulo.', 'nulas.', 'de mesmo sinal e módulos diferentes.'], 1, 'Um corpo perde elétrons e o outro ganha a mesma quantidade.'],
+    ['Na eletrização por atrito de dois corpos inicialmente neutros e isolados do exterior, eles adquirem cargas', ['de mesmo sinal.', 'de sinais opostos e mesmo módulo.', 'nulas.', 'de mesmo sinal e módulos diferentes.'], 1, 'Um corpo perde elétrons e o outro ganha a mesma quantidade.'],
     ['O campo elétrico de uma carga de 4 μC a 0,2 m de distância (k = 9 × 10⁹) tem intensidade', ['1,8 × 10⁵ N/C', '9 × 10⁵ N/C', '9 × 10⁴ N/C', '3,6 × 10⁵ N/C'], 1, 'E = 9×10⁹ · 4×10⁻⁶ / 0,04 = 9×10⁵ N/C.'],
     ['O potencial elétrico criado por uma carga de 2 μC a 0,3 m (k = 9 × 10⁹) é', ['6 × 10⁴ V', '2 × 10⁵ V', '6 × 10³ V', '1,8 × 10⁴ V'], 0, 'V = 9×10⁹ · 2×10⁻⁶ / 0,3 = 6×10⁴ V.'],
-    ['Num campo elétrico uniforme de 1000 V/m, a diferença de potencial entre dois pontos separados por 5 cm na direção do campo é', ['5 V', '50 V', '500 V', '20 V'], 1, 'U = E·d = 1000·0,05 = 50 V.'],
-    ['No interior de um condutor eletrizado em equilíbrio eletrostático, o campo elétrico é', ['máximo.', 'nulo.', 'igual ao da superfície.', 'infinito.'], 1, 'As cargas se distribuem na superfície e o campo interno se anula.'],
+    ['Num campo elétrico uniforme de 1000 V/m, o módulo da diferença de potencial entre dois pontos separados por 5 cm na direção do campo é', ['5 V', '50 V', '500 V', '20 V'], 1, 'U = E·d = 1000·0,05 = 50 V.'],
+    ['No interior de um condutor eletrizado em equilíbrio eletrostático, o campo elétrico é', ['máximo.', 'nulo.', 'igual ao da superfície.', 'infinito.'], 1, 'Em equilíbrio eletrostático, o campo no material condutor é nulo; caso contrário, as cargas livres se moveriam.'],
     ['Uma carga de 2 μC se desloca de A (100 V) para B (40 V). O trabalho da força elétrica é', ['1,2 × 10⁻⁴ J', '2,8 × 10⁻⁴ J', '1,2 × 10⁻² J', '6 × 10⁻⁵ J'], 0, 'τ = q(VA − VB) = 2×10⁻⁶ · 60 = 1,2×10⁻⁴ J.']
   ],
   fc: [
     ['Carga elementar', 'e = 1,6 × 10⁻¹⁹ C'],
     ['Lei de Coulomb', 'F = k|Qq|/d²'],
-    ['Eletrização por contato (esferas iguais)', 'Mesmo sinal; dividem a soma das cargas.'],
-    ['Eletrização por indução', 'Induzido fica com sinal oposto ao do indutor.'],
+    ['Eletrização por contato (esferas iguais)', 'Isoladas e sem influência externa: cada uma fica com metade da carga total; se a soma for zero, ambas ficam neutras.'],
+    ['Eletrização por indução', 'Desfaça o aterramento com o indutor ainda próximo; depois afaste-o. O induzido fica com sinal oposto.'],
     ['Campo de carga puntiforme', 'E = k|Q|/d²'],
     ['Potencial de carga puntiforme', 'V = kQ/d (com sinal)'],
     ['Trabalho da força elétrica', 'τ = q(VA − VB)'],
-    ['Campo uniforme', 'U = E·d']
+    ['Campo uniforme', '|U| = E·d, com d na direção do campo; potencial diminui no sentido de E.']
   ]
 });
 
@@ -127,12 +132,13 @@ EEAR.add({
   id: 'FIS16', m: 'fis', n: 16, t: 'Eletrodinâmica: corrente, resistores e circuitos', peso: 3, h: 3,
   teoria: `
 <h3>Corrente elétrica</h3>
-<div class="f">i = Q/Δt   (A = C/s)     Q = n·e<br>Gráfico i × t: a área é a carga</div>
+<div class="f">Corrente média: i<sub>m</sub> = ΔQ/Δt   (A = C/s)     Q = n·e<br>Gráfico i × t: a área é a carga</div>
 <h3>Leis de Ohm</h3>
+<p>Para condutores ôhmicos, R permanece constante se as condições físicas, especialmente a temperatura, forem mantidas. Na 2ª lei, considere fio homogêneo de seção uniforme. Nas relações dos circuitos abaixo, use corrente contínua em regime estacionário.</p>
 <div class="f">1ª lei: U = R·i<br>2ª lei: R = ρ·L/A   (ρ = resistividade; L = comprimento; A = área da seção)</div>
 <p>Dobrar o comprimento dobra R; dobrar a área reduz R à metade.</p>
 <h3>Potência e energia</h3>
-<div class="f">P = U·i = R·i² = U²/R     E = P·Δt   (kWh = kW × h)</div>
+<div class="f">Potência em resistor: P = U·i = R·i² = U²/R<br>Energia para potência constante: E = P·Δt   (kWh = kW × h)</div>
 <p>Lâmpada "60 W – 120 V": i = 60/120 = 0,5 A e R = 120²/60 = 240 Ω.</p>
 <h3>Associação de resistores</h3>
 <div class="f">Série: R<sub>eq</sub> = R₁ + R₂ + …   (mesma corrente)<br>Paralelo: 1/R<sub>eq</sub> = 1/R₁ + 1/R₂ + …   (mesma tensão)<br>Dois em paralelo: R<sub>eq</sub> = R₁·R₂/(R₁ + R₂)     n iguais em paralelo: R/n</div>
@@ -148,7 +154,7 @@ EEAR.add({
 <ul>
 <li>Nós: a soma das correntes que chegam é igual à soma das que saem.</li>
 <li>Malhas: a soma das tensões numa malha fechada é zero.</li>
-<li>Ponte equilibrada (galvanômetro marca zero): R₁·R₃ = R₂·R₄ (produtos cruzados iguais).</li>
+<li>Ponte de Wheatstone: fonte entre A e C; ramos A → R₁ → B → R₂ → C e A → R₄ → D → R₃ → C; galvanômetro entre B e D. Em equilíbrio, ele marca zero e R₁·R₃ = R₂·R₄.</li>
 </ul>
 <p class="dica">Em circuitos mistos, resolva de dentro para fora: primeiro os paralelos, depois some com os de série.</p>`,
   ex: [
@@ -164,13 +170,13 @@ EEAR.add({
     ['Uma lâmpada de 60 W ligada em 120 V é percorrida por uma corrente de', ['0,5 A', '2 A', '7200 A', '60 A'], 0, 'i = P/U = 60/120 = 0,5 A.'],
     ['Um aparelho de 1000 W funcionando por 3 h consome', ['0,3 kWh', '3 kWh', '30 kWh', '3000 kWh'], 1, 'E = 1 kW · 3 h = 3 kWh.'],
     ['Um gerador de fem 12 V e resistência interna 1 Ω está ligado a um resistor de 5 Ω. A corrente no circuito é', ['2 A', '2,4 A', '12 A', '1 A'], 0, 'i = ε/(R + r) = 12/6 = 2 A.'],
-    ['Se o comprimento de um fio dobra e a área da seção também dobra, sua resistência', ['dobra.', 'quadruplica.', 'não muda.', 'cai pela metade.'], 2, 'R = ρL/A: 2L/2A mantém a razão.'],
+    ['Mantendo o material e a temperatura, se o comprimento de um fio dobra e a área da seção também dobra, sua resistência', ['dobra.', 'quadruplica.', 'não muda.', 'cai pela metade.'], 2, 'R = ρL/A: 2L/2A mantém a razão.'],
     ['O amperímetro ideal deve ser ligado', ['em paralelo, com resistência infinita.', 'em série, com resistência nula.', 'em série, com resistência infinita.', 'em paralelo, com resistência nula.'], 1, 'Ele precisa ser atravessado pela corrente sem alterá-la.'],
     ['Um resistor de 4 Ω está em série com a associação em paralelo de 6 Ω e 3 Ω. A resistência equivalente é', ['6 Ω', '13 Ω', '2 Ω', '7 Ω'], 0, 'Paralelo: 2 Ω; em série com 4 Ω: 6 Ω.']
   ],
   fc: [
-    ['Corrente elétrica', 'i = Q/Δt'],
-    ['1ª lei de Ohm', 'U = R·i'],
+    ['Corrente elétrica média', 'im = ΔQ/Δt; se constante, i = Q/Δt.'],
+    ['1ª lei de Ohm', 'U = R·i, com R constante para condutor ôhmico em condições físicas constantes.'],
     ['2ª lei de Ohm', 'R = ρL/A'],
     ['Potência elétrica', 'P = U·i = Ri² = U²/R'],
     ['Resistores em série', 'Soma das resistências; mesma corrente.'],
@@ -191,28 +197,29 @@ EEAR.add({
 <li>A Terra é um grande ímã: o polo norte geográfico fica perto do polo <b>sul magnético</b>. Por isso o norte da bússola aponta para o norte geográfico.</li>
 </ul>
 <h3>Campo magnético gerado por corrente</h3>
-<div class="f">Fio longo: B = μ₀·i/(2π·d)<br>Centro de espira circular: B = μ₀·i/(2R)<br>Solenoide: B = μ₀·N·i/L<br>μ₀ = 4π × 10⁻⁷ T·m/A</div>
-<p>Sentido: regra da mão direita (polegar na corrente, dedos curvados indicam o campo).</p>
+<p>Considere o vácuo (ou o ar, aproximadamente), fio retilíneo muito longo, espira circular única e campo no interior de um solenoide longo, longe das extremidades.</p>
+<div class="f">Fio longo: B = μ₀·i/(2π·d)<br>Centro de espira circular: B = μ₀·i/(2R)<br>Solenoide: B = μ₀·N·i/L<br>μ₀ ≈ 4π × 10⁻⁷ T·m/A</div>
+<p>No fio retilíneo, use a mão direita: polegar na corrente convencional, dedos curvados indicam o campo. Na espira e no solenoide, curve os dedos no sentido da corrente; o polegar indica o campo no interior.</p>
 <h3>Força magnética</h3>
-<div class="f">Sobre carga em movimento: F = |q|·v·B·sen θ<br>Sobre fio com corrente: F = B·i·L·sen θ</div>
+<div class="f">Sobre carga em movimento: F = |q|·v·B·sen θ (θ entre v e B)<br>Sobre fio retilíneo em campo uniforme: F = B·i·L·sen θ (θ entre a corrente e B)</div>
 <ul>
 <li>Carga parada ou movendo-se paralela ao campo (θ = 0°): F = 0.</li>
-<li>Carga lançada perpendicular a B faz MCU: R = m·v/(|q|·B).</li>
+<li>Sob ação apenas de campo magnético uniforme, uma carga lançada perpendicularmente a B faz MCU: R = m·v/(|q|·B).</li>
 <li>A força magnética é perpendicular à velocidade: não realiza trabalho nem muda o módulo da velocidade.</li>
 <li>Fios paralelos com correntes no mesmo sentido se <b>atraem</b>; em sentidos opostos se repelem.</li>
 </ul>
 <h3>Indução eletromagnética</h3>
-<div class="f">Fluxo: Φ = B·A·cos θ   (weber)<br>Lei de Faraday: |ε| = ΔΦ/Δt<br>Condutor em movimento: ε = B·L·v</div>
+<div class="f">Fluxo em campo uniforme: Φ = B·A·cos θ (θ entre B e a normal à área; weber)<br>Faraday, fem média em uma espira: |ε<sub>m</sub>| = |ΔΦ|/Δt<br>Para N espiras com o mesmo fluxo: |ε<sub>m</sub>| = N·|ΔΦ|/Δt<br>Haste retilínea de comprimento L, com haste, velocidade e campo uniforme mutuamente perpendiculares: |ε| = B·L·v</div>
 <ul>
 <li><b>Lei de Lenz</b>: a corrente induzida surge com sentido que se opõe à variação do fluxo que a criou.</li>
-<li><b>Transformador</b>: U₁/U₂ = N₁/N₂ (e i₁/i₂ = N₂/N₁). Só funciona com corrente <b>alternada</b>, que produz fluxo variável.</li>
+<li><b>Transformador ideal</b>: U₁/U₂ = N₁/N₂ e i₁/i₂ = N₂/N₁ (valores eficazes, com carga no secundário). Requer fluxo variável, normalmente produzido por corrente <b>alternada</b>. Corrente contínua constante não mantém tensão induzida; ao ligar ou desligar, pode haver indução transitória.</li>
 <li>Geradores de usinas e dínamos funcionam por indução.</li>
 </ul>
-<p class="dica">Para haver corrente induzida, o fluxo precisa variar: ímã parado perto da espira não induz nada.</p>`,
+<p class="dica">Para haver corrente induzida num circuito fechado, o fluxo precisa variar. Ímã e espira imóveis, com campo e geometria constantes, não produzem fem induzida.</p>`,
   ex: [
     ['Calcule o campo de um fio longo com 20 A a 10 cm de distância.', '<p>B = 4π×10⁻⁷·20/(2π·0,1) = <b>4 × 10⁻⁵ T</b>.</p>'],
-    ['Um transformador tem 200 espiras no primário e 50 no secundário. Ligado a 220 V, qual a tensão de saída?', '<p>U₂ = 220·50/200 = <b>55 V</b> (rebaixador).</p>'],
-    ['O fluxo numa espira cai de 0,8 Wb para 0,2 Wb em 0,3 s. Qual a fem induzida?', '<p>|ε| = 0,6/0,3 = <b>2 V</b>.</p>']
+    ['Um transformador ideal tem 200 espiras no primário e 50 no secundário. Alimentado com 220 V alternados, qual a tensão de saída?', '<p>U₂ = 220·50/200 = <b>55 V</b> (rebaixador).</p>'],
+    ['O fluxo numa espira cai de 0,8 Wb para 0,2 Wb em 0,3 s. Qual o módulo da fem média induzida?', '<p>ΔΦ = 0,2 − 0,8 = −0,6 Wb. |εₘ| = |ΔΦ|/Δt = 0,6/0,3 = <b>2 V</b>.</p>']
   ],
   q: [
     ['Ao partir um ímã ao meio, obtêm-se', ['um polo norte e um polo sul isolados.', 'dois ímãs, cada um com polo norte e polo sul.', 'dois pedaços sem magnetismo.', 'dois polos norte.'], 1, 'Princípio da inseparabilidade dos polos.'],
@@ -222,9 +229,9 @@ EEAR.add({
     ['Uma carga elétrica que se move paralelamente às linhas de um campo magnético uniforme', ['sofre força máxima.', 'não sofre força magnética.', 'faz movimento circular.', 'para imediatamente.'], 1, 'θ = 0° → sen θ = 0 → F = 0.'],
     ['Um fio de 0,5 m, com corrente de 5 A, está perpendicular a um campo de 0,2 T. A força sobre ele é', ['0,5 N', '2 N', '5 N', '0,1 N'], 0, 'F = B·i·L = 0,2·5·0,5 = 0,5 N.'],
     ['Dois fios paralelos percorridos por correntes no mesmo sentido', ['se repelem.', 'se atraem.', 'não interagem.', 'giram.'], 1, 'Correntes de mesmo sentido: atração.'],
-    ['Um transformador tem 100 espiras no primário e 500 no secundário. Ligado a 110 V, fornece', ['22 V', '110 V', '550 V', '5500 V'], 2, 'U₂ = 110·500/100 = 550 V.'],
-    ['Um transformador não funciona ligado a uma bateria (corrente contínua) porque', ['a tensão é muito baixa.', 'não há variação de fluxo magnético.', 'a corrente é alta demais.', 'a bateria não tem polos.'], 1, 'A indução exige fluxo variável, que só a corrente alternada produz.'],
-    ['O fluxo magnético numa espira varia de 0,5 Wb para 0,1 Wb em 0,2 s. A fem induzida tem módulo', ['0,08 V', '2 V', '3 V', '0,4 V'], 1, '|ε| = ΔΦ/Δt = 0,4/0,2 = 2 V.']
+    ['Um transformador ideal tem 100 espiras no primário e 500 no secundário. Alimentado com 110 V alternados, fornece', ['22 V', '110 V', '550 V', '5500 V'], 2, 'U₂ = 110·500/100 = 550 V.'],
+    ['Um transformador ligado diretamente a uma bateria não mantém tensão induzida no secundário após o transitório de ligação porque', ['a tensão é muito baixa.', 'não há variação de fluxo magnético.', 'a corrente é alta demais.', 'a bateria não tem polos.'], 1, 'Após o transitório, a corrente contínua constante produz fluxo constante e não mantém fem no secundário. Variações ao ligar e desligar podem induzir tensão.'],
+    ['O fluxo magnético numa espira varia de 0,5 Wb para 0,1 Wb em 0,2 s. A fem média induzida tem módulo', ['0,08 V', '2 V', '3 V', '0,4 V'], 1, 'ΔΦ = 0,1 − 0,5 = −0,4 Wb; |εₘ| = |ΔΦ|/Δt = 0,4/0,2 = 2 V.']
   ],
   fc: [
     ['Inseparabilidade dos polos', 'Partindo um ímã, cada pedaço tem norte e sul.'],
@@ -232,8 +239,8 @@ EEAR.add({
     ['Campo de fio longo', 'B = μ₀i/(2πd)'],
     ['Força sobre carga em movimento', 'F = |q|vB sen θ'],
     ['Força sobre fio', 'F = B·i·L·sen θ'],
-    ['Lei de Faraday', '|ε| = ΔΦ/Δt'],
+    ['Lei de Faraday', 'Uma espira: |εm| = |ΔΦ|/Δt; N espiras com mesmo fluxo: N·|ΔΦ|/Δt.'],
     ['Lei de Lenz', 'A corrente induzida se opõe à variação do fluxo.'],
-    ['Transformador', 'U₁/U₂ = N₁/N₂; só com corrente alternada.']
+    ['Transformador ideal', 'U₁/U₂ = N₁/N₂; requer fluxo variável, normalmente com corrente alternada.']
   ]
 });
