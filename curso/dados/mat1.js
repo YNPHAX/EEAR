@@ -20,7 +20,7 @@ EEAR.add({
 </ul>
 <h3>Intervalos</h3>
 <p>[a, b] fechado (inclui extremos); (a, b) ou ]a, b[ aberto; [a, b) semiaberto. Para unir ou intersectar, desenhe os intervalos numa reta.</p>
-<p class="dica">√9 = 3 é racional; √5 é irracional. Raiz de número que não é quadrado perfeito é irracional.</p>`,
+<p class="dica">√9 = 3 é racional; √5 é irracional. A raiz quadrada de um número natural que não é quadrado perfeito é irracional. Essa regra não vale para qualquer número real: √(1/4) = 1/2 é racional.</p>`,
   ex: [
     ['Numa turma de 50 alunos, 30 gostam de Física, 25 de Matemática e 8 não gostam de nenhuma. Quantos gostam das duas?', '<p>Gostam de pelo menos uma: 50 − 8 = 42. Então 42 = 30 + 25 − x → x = <b>13</b>.</p>'],
     ['Determine a fração geratriz de 0,4545…', '<p>Período 45 (dois algarismos): 45/99 = <b>5/11</b>.</p>'],
@@ -66,11 +66,13 @@ EEAR.add({
 <li><b>Injetora</b>: elementos diferentes têm imagens diferentes.</li>
 <li><b>Sobrejetora</b>: a imagem é igual ao contradomínio.</li>
 <li><b>Bijetora</b>: injetora e sobrejetora. Só as bijetoras têm inversa.</li>
+<li>Para classificar uma função como par ou ímpar, seu domínio deve ser simétrico em relação a zero: se x pertence ao domínio, −x também deve pertencer.</li>
 <li><b>Par</b>: f(−x) = f(x) (gráfico simétrico ao eixo y, ex.: x², cos x). <b>Ímpar</b>: f(−x) = −f(x) (simétrico à origem, ex.: x³, sen x).</li>
 <li><b>Crescente</b>: x aumenta e f(x) aumenta. <b>Decrescente</b>: x aumenta e f(x) diminui.</li>
 </ul>
 <h3>Função composta</h3>
 <div class="f">(f ∘ g)(x) = f(g(x))   → primeiro aplica g, depois f</div>
+<p>A composta está definida para os x do domínio de g tais que g(x) pertence ao domínio de f.</p>
 <p>Ex.: f(x) = 2x + 1 e g(x) = x². f(g(3)) = f(9) = 19, enquanto g(f(3)) = g(7) = 49. Em geral f ∘ g ≠ g ∘ f.</p>
 <h3>Função inversa</h3>
 <ol><li>Troque f(x) por y.</li><li>Troque x por y e y por x.</li><li>Isole o novo y.</li></ol>
@@ -98,7 +100,7 @@ EEAR.add({
     ['Condição de domínio: raiz par', 'Radicando ≥ 0 (> 0 se estiver no denominador).'],
     ['(f ∘ g)(x)', 'f(g(x)): aplica g primeiro.'],
     ['Como achar a inversa', 'Troque x por y e isole y.'],
-    ['Função par x ímpar', 'Par: f(−x) = f(x). Ímpar: f(−x) = −f(x).'],
+    ['Função par x ímpar', 'Em domínio simétrico em relação a zero: par, f(−x) = f(x); ímpar, f(−x) = −f(x).'],
     ['Bijetora', 'Injetora e sobrejetora; só ela tem inversa.'],
     ['Teste da reta vertical', 'Gráfico é função se toda vertical corta no máximo uma vez.']
   ]
@@ -111,11 +113,12 @@ EEAR.add({
 <ul>
 <li>Gráfico: reta. <b>a</b> = coeficiente angular (inclinação); <b>b</b> = coeficiente linear (onde a reta corta o eixo y).</li>
 <li>a &gt; 0: crescente; a &lt; 0: decrescente; a = 0: constante.</li>
-<li>Zero (raiz): x = −b/a.</li>
+<li>Se a ≠ 0, o zero é x = −b/a. Se a = 0 e b ≠ 0, não há zero; se a = b = 0, todo x do domínio é zero da função.</li>
 </ul>
-<div class="f">a = (y₂ − y₁)/(x₂ − x₁)   (a partir de dois pontos)</div>
+<div class="f">a = (y₂ − y₁)/(x₂ − x₁)   (a partir de dois pontos com x₁ ≠ x₂)</div>
 <p>Inequação do 1º grau: resolva como equação; ao multiplicar ou dividir por número negativo, <b>inverta o sinal</b>.</p>
 <h3>Função quadrática: f(x) = ax² + bx + c (a ≠ 0)</h3>
+<p>Considere domínio ℝ nas fórmulas de imagem e extremo abaixo. A fórmula das raízes fornece soluções reais quando Δ ≥ 0.</p>
 <div class="f">Δ = b² − 4ac     x = (−b ± √Δ)/(2a)<br>Soma das raízes: S = −b/a     Produto: P = c/a<br>Vértice: x<sub>v</sub> = −b/(2a)     y<sub>v</sub> = −Δ/(4a)</div>
 <ul>
 <li>a &gt; 0: concavidade para cima, vértice é ponto de <b>mínimo</b>. a &lt; 0: para baixo, vértice é ponto de <b>máximo</b>.</li>
@@ -124,8 +127,8 @@ EEAR.add({
 <li>Imagem: a &gt; 0 → [y<sub>v</sub>, +∞); a &lt; 0 → (−∞, y<sub>v</sub>].</li>
 </ul>
 <h3>Inequação do 2º grau</h3>
-<p>Ache as raízes e faça o estudo do sinal. Para a &gt; 0, a função é negativa entre as raízes e positiva fora delas. Ex.: x² − 9 &lt; 0 → −3 &lt; x &lt; 3.</p>
-<p class="dica">Problemas de "altura máxima", "lucro máximo" e "área máxima" são sempre o y do vértice. "Em que instante" ou "quantas unidades" é o x do vértice.</p>`,
+<p>Ache as raízes e faça o estudo do sinal. Com duas raízes reais distintas (Δ &gt; 0) e a &gt; 0, a função é negativa entre as raízes e positiva fora delas. Se Δ = 0, o sinal é o de a fora da raiz dupla; se Δ &lt; 0, o sinal é o de a para todo x real. Ex.: x² − 9 &lt; 0 → −3 &lt; x &lt; 3.</p>
+<p class="dica">Quando a grandeza é modelada por uma função quadrática com a &lt; 0 e o vértice pertence ao domínio permitido, o máximo é y do vértice, atingido em x do vértice. Em domínios restritos, verifique também os limites e, quando incluídos, os extremos do intervalo.</p>`,
   ex: [
     ['Determine a função afim cujo gráfico passa por (1, 3) e (3, 7).', '<p>a = (7 − 3)/(3 − 1) = 2. Em (1, 3): 3 = 2·1 + b → b = 1. Logo <b>f(x) = 2x + 1</b>.</p>'],
     ['Uma bola tem altura h(t) = −5t² + 20t (metros, t em segundos). Qual a altura máxima?', '<p>t<sub>v</sub> = −20/(2·(−5)) = 2 s. h(2) = −20 + 40 = <b>20 m</b>.</p>'],
@@ -144,11 +147,11 @@ EEAR.add({
     ['Um projétil tem altura h(t) = −5t² + 20t, em metros. Sua altura máxima é', ['10 m', '15 m', '20 m', '40 m'], 2, 'tᵥ = 2 s e h(2) = −20 + 40 = 20 m.']
   ],
   fc: [
-    ['Coeficiente angular por dois pontos', 'a = (y₂ − y₁)/(x₂ − x₁)'],
-    ['Zero da função afim', 'x = −b/a'],
-    ['Fórmula de Bhaskara', 'x = (−b ± √Δ)/2a, com Δ = b² − 4ac.'],
+    ['Coeficiente angular por dois pontos', 'a = (y₂ − y₁)/(x₂ − x₁), com x₁ ≠ x₂.'],
+    ['Zero da função afim', 'x = −b/a se a ≠ 0; com a = 0, verifique se b é zero.'],
+    ['Fórmula de Bhaskara', 'x = (−b ± √Δ)/(2a), com a ≠ 0; raízes reais se Δ = b² − 4ac ≥ 0.'],
     ['Soma e produto das raízes', 'S = −b/a; P = c/a.'],
-    ['Vértice da parábola', 'xᵥ = −b/2a; yᵥ = −Δ/4a.'],
+    ['Vértice da parábola', 'xᵥ = −b/(2a); yᵥ = −Δ/(4a), com a ≠ 0.'],
     ['Sinal de Δ', '> 0: duas raízes; = 0: uma (dupla); < 0: nenhuma real.'],
     ['a > 0 na parábola', 'Concavidade para cima, vértice é mínimo.'],
     ['Inequação: multiplicou por negativo', 'Inverta o sinal da desigualdade.']
@@ -204,6 +207,7 @@ EEAR.add({
   id: 'MAT05', m: 'mat', n: 5, t: 'Função exponencial e equações exponenciais', peso: 2, h: 2,
   teoria: `
 <h3>Propriedades das potências</h3>
+<p>Para as identidades abaixo com expoentes reais, considere bases a &gt; 0 e b &gt; 0. No expoente fracionário m/n, m é inteiro e n é inteiro positivo. Bases nulas ou negativas exigem análise das condições de existência; 0⁰ não é definido neste estudo.</p>
 <div class="f">a<sup>m</sup> · a<sup>n</sup> = a<sup>m+n</sup>     a<sup>m</sup> / a<sup>n</sup> = a<sup>m−n</sup>     (a<sup>m</sup>)<sup>n</sup> = a<sup>m·n</sup><br>a<sup>0</sup> = 1     a<sup>−n</sup> = 1/a<sup>n</sup>     a<sup>m/n</sup> = ⁿ√(a<sup>m</sup>)     (a·b)<sup>n</sup> = a<sup>n</sup>·b<sup>n</sup></div>
 <h3>Função exponencial: f(x) = a<sup>x</sup> (a &gt; 0, a ≠ 1)</h3>
 <ul>
@@ -215,12 +219,13 @@ EEAR.add({
 <ul>
 <li>2<sup>x+1</sup> = 32 → 2<sup>x+1</sup> = 2<sup>5</sup> → x = 4.</li>
 <li>9<sup>x</sup> = 27 → 3<sup>2x</sup> = 3<sup>3</sup> → x = 3/2.</li>
-<li>Equações que viram 2º grau: 4<sup>x</sup> − 3·2<sup>x</sup> + 2 = 0. Faça y = 2<sup>x</sup>: y² − 3y + 2 = 0 → y = 1 ou y = 2 → x = 0 ou x = 1.</li>
+<li>Equações que viram 2º grau: 4<sup>x</sup> − 3·2<sup>x</sup> + 2 = 0. Faça y = 2<sup>x</sup> &gt; 0: y² − 3y + 2 = 0 → y = 1 ou y = 2 → x = 0 ou x = 1.</li>
 </ul>
 <h3>Inequações exponenciais</h3>
 <p>Com bases iguais: se a &gt; 1, <b>mantém</b> o sinal; se 0 &lt; a &lt; 1, <b>inverte</b>. Ex.: (1/2)<sup>x</sup> &gt; (1/2)<sup>3</sup> → x &lt; 3.</p>
 <h3>Aplicações</h3>
 <div class="f">Juros compostos: M = C(1 + i)<sup>t</sup><br>Crescimento: P(t) = P₀ · 2<sup>t/T</sup> (T = tempo para dobrar)<br>Decaimento: m(t) = m₀ · (1/2)<sup>t/T</sup> (T = meia-vida)</div>
+<p>Em juros compostos, i é a taxa em forma decimal por período e t é o número desses períodos. Nas fórmulas de crescimento e meia-vida, T &gt; 0 e t e T devem estar na mesma unidade.</p>
 <p class="dica">Decore as potências de 2 (até 2¹⁰ = 1024), de 3 (até 3⁶ = 729) e de 5 (até 5⁵ = 3125). Isso acelera muito a igualdade de bases.</p>`,
   ex: [
     ['Resolva 8<sup>x</sup> = 16.', '<p>2<sup>3x</sup> = 2<sup>4</sup> → 3x = 4 → <b>x = 4/3</b>.</p>'],
@@ -240,13 +245,13 @@ EEAR.add({
     ['Um capital de R$ 1.000,00 aplicado a juros compostos de 10% ao mês, após 2 meses, gera um montante de', ['R$ 1.200,00', 'R$ 1.210,00', 'R$ 1.100,00', 'R$ 1.221,00'], 1, 'M = 1000 · 1,1² = 1000 · 1,21 = 1210.']
   ],
   fc: [
-    ['aᵐ · aⁿ e aᵐ / aⁿ', 'aᵐ⁺ⁿ e aᵐ⁻ⁿ'],
-    ['a⁻ⁿ e a^(m/n)', '1/aⁿ e ⁿ√(aᵐ)'],
+    ['aᵐ · aⁿ e aᵐ / aⁿ', 'aᵐ⁺ⁿ e aᵐ⁻ⁿ; para expoentes reais, use a > 0.'],
+    ['a⁻ⁿ e a^(m/n)', '1/aⁿ e ⁿ√(aᵐ), com a > 0, m inteiro e n inteiro positivo no expoente fracionário.'],
     ['Exponencial crescente ou decrescente?', 'Base > 1: crescente. 0 < base < 1: decrescente.'],
-    ['Ponto fixo de f(x) = aˣ', '(0, 1). Imagem (0, +∞).'],
+    ['Ponto comum aos gráficos de f(x) = aˣ', '(0, 1). Imagem (0, +∞).'],
     ['Inequação com base entre 0 e 1', 'Inverte o sinal.'],
     ['Juros compostos', 'M = C(1 + i)ᵗ'],
     ['Meia-vida', 'm = m₀ · (1/2)^(t/T)'],
-    ['4ˣ − k·2ˣ + c = 0', 'Substitua y = 2ˣ e resolva o 2º grau.']
+    ['4ˣ − k·2ˣ + c = 0', 'Substitua y = 2ˣ > 0; resolva o 2º grau, descarte y ≤ 0 e retorne a x.']
   ]
 });

@@ -8,8 +8,9 @@ EEAR.add({
 <h3>Consequências</h3>
 <div class="f">log<sub>a</sub> 1 = 0     log<sub>a</sub> a = 1     log<sub>a</sub> a<sup>n</sup> = n     a<sup>log<sub>a</sub> b</sup> = b</div>
 <h3>Propriedades operatórias</h3>
+<p>Nas propriedades, a &gt; 0, a ≠ 1 e os argumentos b e c dos logaritmos são positivos. Na mudança de base, a nova base c também deve ser diferente de 1. Na regra da potência, b &gt; 0 e n é real.</p>
 <div class="f">log<sub>a</sub>(b · c) = log<sub>a</sub> b + log<sub>a</sub> c<br>log<sub>a</sub>(b / c) = log<sub>a</sub> b − log<sub>a</sub> c<br>log<sub>a</sub> b<sup>n</sup> = n · log<sub>a</sub> b<br>Mudança de base: log<sub>a</sub> b = log<sub>c</sub> b / log<sub>c</sub> a</div>
-<p>Com log 2 ≈ 0,30 e log 3 ≈ 0,48, a prova pede valores como: log 4 = 0,60; log 5 = log(10/2) = 0,70; log 6 = 0,78; log 8 = 0,90; log 12 = 1,08.</p>
+<p>Com log 2 ≈ 0,30 e log 3 ≈ 0,48, a prova pede valores como: log 4 ≈ 0,60; log 5 = log(10/2) ≈ 0,70; log 6 ≈ 0,78; log 8 ≈ 0,90; log 12 ≈ 1,08.</p>
 <h3>Função logarítmica: f(x) = log<sub>a</sub> x</h3>
 <ul>
 <li>Domínio (0, +∞), imagem ℝ. Passa por (1, 0). É a inversa da exponencial.</li>
@@ -43,10 +44,10 @@ EEAR.add({
   fc: [
     ['Definição de logaritmo', 'logₐ b = x ⇔ aˣ = b (a > 0, a ≠ 1, b > 0).'],
     ['log do produto e do quociente', 'Soma e subtração dos logs.'],
-    ['log de potência', 'logₐ bⁿ = n · logₐ b'],
-    ['Mudança de base', 'logₐ b = log b / log a'],
+    ['log de potência', 'logₐ(bⁿ) = n · logₐ b, com a > 0, a ≠ 1 e b > 0.'],
+    ['Mudança de base', 'logₐ b = log b / log a, com a > 0, a ≠ 1 e b > 0 (log decimal).'],
     ['log 2 e log 3 (aprox.)', '0,30 e 0,48'],
-    ['log 5 a partir de log 2', '1 − log 2 = 0,70'],
+    ['log 5 a partir de log 2', '1 − log 2 ≈ 0,70'],
     ['logₐ 1 e logₐ a', '0 e 1'],
     ['Último passo da equação logarítmica', 'Verificar a condição de existência.']
   ]
@@ -62,11 +63,12 @@ EEAR.add({
 <h3>Progressão geométrica (PG)</h3>
 <p>Cada termo é o anterior <b>multiplicado</b> por uma razão q.</p>
 <div class="f">a<sub>n</sub> = a<sub>1</sub> · q<sup>n−1</sup><br>S<sub>n</sub> = a<sub>1</sub>(q<sup>n</sup> − 1)/(q − 1)  (q ≠ 1)<br>Soma infinita (|q| &lt; 1): S = a<sub>1</sub>/(1 − q)<br>Termo médio: b² = a · c  para (a, b, c) em PG</div>
-<p>Três termos em PG: use (x/q, x, x·q), que simplifica o produto: x³.</p>
+<p>Três termos em PG com q ≠ 0: use (x/q, x, x·q), que simplifica o produto: x³.</p>
+<p>Os índices n são inteiros positivos. Se q = 1, Sₙ = n·a₁. Se q = 0, o primeiro termo é a₁ e todos os seguintes são zero, evitando 0⁰ na fórmula do termo geral.</p>
 <h3>Classificação</h3>
 <ul>
 <li>PA: r &gt; 0 crescente, r &lt; 0 decrescente, r = 0 constante.</li>
-<li>PG: q &gt; 1 (com a₁ &gt; 0) crescente; 0 &lt; q &lt; 1 (com a₁ &gt; 0) decrescente; q &lt; 0 alternante.</li>
+<li>PG: q &gt; 1 (com a₁ &gt; 0) crescente; 0 &lt; q &lt; 1 (com a₁ &gt; 0) decrescente; q &lt; 0 e a₁ ≠ 0: sinais alternados; se a₁ = 0, todos os termos são zero.</li>
 </ul>
 <p class="dica">"Quantos múltiplos de 7 existem entre 10 e 100" é PA: ache o primeiro (14) e o último (98) e use aₙ = a₁ + (n − 1)r.</p>`,
   ex: [
@@ -79,7 +81,7 @@ EEAR.add({
     ['A soma dos 10 primeiros termos da PA (2, 5, 8, …) é', ['145', '155', '165', '290'], 1, 'a₁₀ = 2 + 9·3 = 29. S = (2 + 29)·10/2 = 155.'],
     ['O 6º termo da PG (2, 6, 18, …) é', ['162', '243', '486', '1458'], 2, 'a₆ = 2·3⁵ = 2·243 = 486.'],
     ['O valor da soma infinita 1 + 1/2 + 1/4 + 1/8 + … é', ['1,5', '2', '3', '∞'], 1, 'S = 1/(1 − 1/2) = 2.'],
-    ['Três números em PA têm soma 15 e produto 80. O maior deles é', ['6', '7', '8', '10'], 2, '(5 − r)·5·(5 + r) = 80 → 25 − r² = 16 → r = 3: números 2, 5, 8.'],
+    ['Três números em PA têm soma 15 e produto 80. O maior deles é', ['6', '7', '8', '10'], 2, '(5 − r)·5·(5 + r) = 80 → 25 − r² = 16 → r = ±3: números 2, 5, 8, em ordem crescente ou decrescente; o maior é 8.'],
     ['A soma dos 5 primeiros termos da PG (3, 6, 12, …) é', ['48', '93', '96', '189'], 1, 'S = 3(2⁵ − 1)/(2 − 1) = 3·31 = 93.'],
     ['Quantos múltiplos de 7 existem entre 10 e 100?', ['12', '13', '14', '15'], 1, 'De 14 a 98: 98 = 14 + (n − 1)·7 → n = 13.'],
     ['Numa PG, a₁ = 5 e a₄ = 40. A razão é', ['2', '3', '4', '8'], 0, '40 = 5·q³ → q³ = 8 → q = 2.'],
@@ -90,11 +92,11 @@ EEAR.add({
     ['Termo geral da PA', 'aₙ = a₁ + (n − 1)r'],
     ['Soma da PA', 'Sₙ = (a₁ + aₙ)n/2'],
     ['Termo geral da PG', 'aₙ = a₁ · qⁿ⁻¹'],
-    ['Soma finita da PG', 'Sₙ = a₁(qⁿ − 1)/(q − 1)'],
+    ['Soma finita da PG', 'Sₙ = a₁(qⁿ − 1)/(q − 1) se q ≠ 1; se q = 1, Sₙ = n·a₁.'],
     ['Soma infinita da PG', 'S = a₁/(1 − q), com |q| < 1.'],
     ['Termo médio na PA e na PG', 'PA: média aritmética. PG: b² = a·c.'],
     ['Três termos em PA (notação)', 'x − r, x, x + r'],
-    ['Três termos em PG (notação)', 'x/q, x, xq']
+    ['Três termos em PG (notação)', 'x/q, x, xq, com q ≠ 0.']
   ]
 });
 
@@ -115,6 +117,7 @@ EEAR.add({
 <h3>Determinantes</h3>
 <div class="f">2 × 2: det [a b; c d] = ad − bc<br>3 × 3 (Sarrus): repita as duas primeiras colunas; some os produtos das diagonais principais e subtraia os das secundárias</div>
 <h3>Propriedades</h3>
+<p>Determinantes são definidos para matrizes quadradas; na propriedade det(AB) = det(A) · det(B), A e B são matrizes quadradas da mesma ordem. As expressões com A⁻¹ pressupõem det A ≠ 0.</p>
 <ul>
 <li>Fila (linha ou coluna) nula, duas filas iguais ou proporcionais → det = 0.</li>
 <li>Trocar duas filas de lugar troca o sinal do determinante.</li>
@@ -147,8 +150,8 @@ EEAR.add({
     ['det(kA) com A de ordem n', 'kⁿ · det A'],
     ['Quando det = 0', 'Fila nula, filas iguais ou proporcionais.'],
     ['Trocar duas filas', 'Troca o sinal do determinante.'],
-    ['Inversa 2×2', '(1/det)·[d −b; −c a]'],
-    ['det(AB) e det(A⁻¹)', 'det A · det B e 1/det A']
+    ['Inversa 2×2', '(1/det A)·[d −b; −c a], somente se det A ≠ 0.'],
+    ['det(AB) e det(A⁻¹)', 'det A · det B (A e B quadradas de mesma ordem); 1/det A se det A ≠ 0.']
   ]
 });
 
@@ -161,6 +164,7 @@ EEAR.add({
 <li><b>Adição</b>: multiplique as equações para que uma incógnita tenha coeficientes opostos e some.</li>
 </ul>
 <h3>Classificação</h3>
+<p>As descrições por retas e proporcionalidade na tabela referem-se a duas equações com duas incógnitas, cada uma com ao menos um coeficiente não nulo. Para sistemas gerais, use a quantidade de soluções; equações não precisam ser proporcionais para haver infinitas soluções.</p>
 <div class="tbl"><table><tbody>
 <tr><td><b>SPD</b> (possível e determinado)</td><td>uma única solução; det dos coeficientes ≠ 0</td></tr>
 <tr><td><b>SPI</b> (possível e indeterminado)</td><td>infinitas soluções; equações proporcionais (retas coincidentes)</td></tr>
@@ -168,12 +172,13 @@ EEAR.add({
 </tbody></table></div>
 <p>Exemplos: {x + y = 2; 2x + 2y = 4} é SPI. {x + y = 2; x + y = 5} é SI.</p>
 <h3>Regra de Cramer</h3>
+<p>Aplica-se a sistemas quadrados (mesmo número de equações e incógnitas), com determinante dos coeficientes diferente de zero.</p>
 <div class="f">x = D<sub>x</sub>/D,  y = D<sub>y</sub>/D,  z = D<sub>z</sub>/D   (D = det dos coeficientes ≠ 0)<br>D<sub>x</sub>: troque a coluna de x pela coluna dos termos independentes</div>
 <h3>Escalonamento (3 × 3)</h3>
 <p>Elimine incógnitas por combinação de linhas até chegar à forma triangular e resolva de baixo para cima.</p>
 <h3>Discussão com parâmetro</h3>
 <p>Se D ≠ 0, o sistema é SPD. Se D = 0, ele é SPI ou SI (verifique as equações).</p>
-<p><b>Sistema homogêneo</b> (termos independentes nulos) é sempre possível: tem pelo menos a solução trivial (0, 0, 0).</p>
+<p><b>Sistema homogêneo</b> (termos independentes nulos) é sempre possível: tem pelo menos a solução trivial (todas as incógnitas iguais a zero).</p>
 <p class="dica">Em problemas com texto, defina as incógnitas com clareza ("s = preço do suco") antes de montar as equações.</p>`,
   ex: [
     ['Resolva {2x + y = 7; x − y = 2}.', '<p>Somando: 3x = 9 → x = 3; y = 7 − 6 = 1. Solução (3, 1).</p>'],
@@ -185,7 +190,7 @@ EEAR.add({
     ['A solução do sistema {2x + 3y = 12; x − y = 1} é', ['(3, 2)', '(2, 3)', '(1, 3)', '(3, 1)'], 0, 'x = y + 1 → 2y + 2 + 3y = 12 → y = 2, x = 3.'],
     ['O sistema {x + y = 2; 2x + 2y = 4} é', ['SPD', 'SPI', 'SI', 'homogêneo'], 1, 'A segunda equação é o dobro da primeira: infinitas soluções.'],
     ['O sistema {x + y = 2; x + y = 5} é', ['SPD', 'SPI', 'SI', 'trivial'], 2, 'Mesmo lado esquerdo com resultados diferentes: impossível.'],
-    ['O sistema {kx + 2y = 1; 3x + y = 2} tem solução única para', ['k = 6', 'k ≠ 6', 'k = 2', 'k ≠ 2'], 1, 'D = k·1 − 2·3 = k − 6 ≠ 0 → k ≠ 6.'],
+    ['A condição necessária e suficiente para que o sistema {kx + 2y = 1; 3x + y = 2} tenha solução única é', ['k = 6', 'k ≠ 6', 'k = 2', 'k ≠ 2'], 1, 'D = k·1 − 2·3 = k − 6 ≠ 0 → k ≠ 6.'],
     ['No sistema {x + y + z = 6; y + z = 5; z = 3}, o valor de x é', ['1', '2', '3', '6'], 0, 'z = 3, y = 2, x = 1.'],
     ['Dois sucos e um sanduíche custam R$ 16,00; um suco e dois sanduíches custam R$ 20,00. O sanduíche custa', ['R$ 4,00', 'R$ 6,00', 'R$ 8,00', 'R$ 10,00'], 2, '2s + w = 16 e s + 2w = 20 → s = 4 e w = 8.'],
     ['Um sistema linear homogêneo é sempre', ['impossível.', 'possível.', 'indeterminado.', 'determinado.'], 1, 'Admite ao menos a solução trivial (todas as incógnitas iguais a zero).'],
@@ -193,10 +198,10 @@ EEAR.add({
     ['A soma das idades de dois irmãos é 50 e a diferença é 10. A idade do mais velho é', ['25', '30', '35', '40'], 1, 'x + y = 50, x − y = 10 → x = 30.']
   ],
   fc: [
-    ['SPD', 'Solução única; D ≠ 0.'],
-    ['SPI', 'Infinitas soluções; equações proporcionais.'],
-    ['SI', 'Sem solução; retas paralelas.'],
-    ['Regra de Cramer', 'x = Dx/D, y = Dy/D.'],
+    ['SPD', 'Solução única. Em sistema quadrado, equivale a D ≠ 0.'],
+    ['SPI', 'Infinitas soluções; em duas equações que representam retas, elas são coincidentes.'],
+    ['SI', 'Sem solução; em duas equações que representam retas, elas são paralelas distintas.'],
+    ['Regra de Cramer', 'Em sistema quadrado com D ≠ 0: x = Dx/D, y = Dy/D.'],
     ['Sistema homogêneo', 'Sempre possível (solução trivial).'],
     ['Discussão: D = 0', 'SPI ou SI, verificar as equações.'],
     ['Método da adição', 'Deixe coeficientes opostos e some as equações.']
@@ -209,6 +214,7 @@ EEAR.add({
 <h3>Princípio fundamental da contagem</h3>
 <p>Se uma decisão tem m opções e outra, independente, tem n opções, o total é <b>m · n</b>. Monte os "tracinhos" e preencha cada etapa.</p>
 <h3>Fórmulas</h3>
+<p>Considere n e p inteiros, com 0 ≤ p ≤ n. Arranjos e combinações simples escolhem elementos distintos, sem repetição; nas permutações com repetição, a, b, … são as quantidades de elementos idênticos e somam n.</p>
 <div class="f">n! = n·(n − 1)·…·1    0! = 1<br>Arranjo (ordem importa): A<sub>n,p</sub> = n!/(n − p)!<br>Combinação (ordem não importa): C<sub>n,p</sub> = n!/[p!(n − p)!]<br>Permutação: P<sub>n</sub> = n!<br>Permutação com repetição: n!/(a!·b!·…)</div>
 <ul>
 <li><b>A ordem importa?</b> (presidente e vice, senhas, pódio) → arranjo ou PFC.</li>
@@ -216,7 +222,7 @@ EEAR.add({
 <li>Anagramas: permutação das letras. ARARA: 5!/(3!·2!) = 10.</li>
 </ul>
 <h3>Binômio de Newton</h3>
-<div class="f">(a + b)<sup>n</sup> tem n + 1 termos<br>Termo geral: T<sub>p+1</sub> = C<sub>n,p</sub> · a<sup>n−p</sup> · b<sup>p</sup><br>Soma dos coeficientes: substitua as variáveis por 1</div>
+<div class="f">Para n inteiro não negativo, (a + b)<sup>n</sup> tem n + 1 parcelas no desenvolvimento formal, antes de substituir a e b ou reduzir termos semelhantes<br>Termo geral: T<sub>p+1</sub> = C<sub>n,p</sub> · a<sup>n−p</sup> · b<sup>p</sup><br>Soma dos coeficientes: substitua as variáveis por 1</div>
 <p>Ex.: coeficiente de x³ em (x + 2)<sup>5</sup>: x<sup>5−p</sup> = x³ → p = 2 → C<sub>5,2</sub>·2² = 10·4 = 40.</p>
 <p>Triângulo de Pascal: cada número é a soma dos dois acima; a linha n tem soma 2<sup>n</sup>.</p>
 <p class="dica">Simplifique fatoriais cortando: 8!/6! = 8·7 = 56. Nunca calcule 8! inteiro.</p>`,
@@ -239,12 +245,12 @@ EEAR.add({
   ],
   fc: [
     ['Arranjo x combinação', 'Arranjo: a ordem importa. Combinação: não importa.'],
-    ['Fórmula do arranjo', 'Aₙ,ₚ = n!/(n − p)!'],
-    ['Fórmula da combinação', 'Cₙ,ₚ = n!/[p!(n − p)!]'],
+    ['Fórmula do arranjo', 'Aₙ,ₚ = n!/(n − p)!; n e p inteiros, 0 ≤ p ≤ n, sem repetição.'],
+    ['Fórmula da combinação', 'Cₙ,ₚ = n!/[p!(n − p)!]; n e p inteiros, 0 ≤ p ≤ n, sem repetição.'],
     ['Anagramas com letras repetidas', 'n!/(a!·b!·…)'],
     ['Termo geral do binômio', 'Tₚ₊₁ = Cₙ,ₚ · aⁿ⁻ᵖ · bᵖ'],
     ['Soma dos coeficientes de um binômio', 'Substitua as variáveis por 1.'],
     ['0!', '1'],
-    ['Número de termos de (a + b)ⁿ', 'n + 1']
+    ['Número de parcelas formais de (a + b)ⁿ', 'n + 1, para n inteiro não negativo, antes de substituições ou redução de termos semelhantes.']
   ]
 });
