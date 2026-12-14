@@ -120,6 +120,30 @@ async function testarNavegador(E) {
     await ctx.close();
   }
 
+  console.log('\n== aba Fórmulas (Física)');
+  {
+    const antes = base({});
+    const { ctx, p, salvo, erros } = await abrir(antes);
+    const abrirAula = async id => {
+      const m = E.modulos.find(x => x.id === id);
+      await p.click('[data-a="tab"][data-v="materias"]'); await p.waitForTimeout(80); await p.click(`[data-a="mat"][data-s="${m.m}"]`); await p.waitForTimeout(100);
+      await p.click(`[data-a="mod"][data-id="${id}"]`); await p.waitForTimeout(120);
+    };
+    await abrirAula('FIS05');
+    const temAba = await p.locator('[data-a="aba"][data-aba="form"]').count();
+    if (temAba) { await p.click('[data-a="aba"][data-aba="form"]'); await p.waitForTimeout(120); }
+    const t = await p.locator('main').innerText(), fx = E.formulas.FIS05;
+    ok(temAba && fx.every(x => t.includes(x.n.replace(/<[^>]+>/g, ''))) && /Princípio/.test(t) && /Erro comum/.test(t),
+      `FIS05: a aba Fórmulas mostra as ${fx.length} fórmulas com tipo, origem e erro comum`);
+    await abrirAula('POR01');
+    const semAba = !(await p.locator('[data-a="aba"][data-aba="form"]').count());
+    await abrirAula('FIS18');
+    ok(semAba && !(await p.locator('[data-a="aba"][data-aba="form"]').count()), 'aulas sem fórmulas explicadas (POR01, FIS18) não mostram a aba');
+    const depois = await salvo();
+    ok(intactos(antes, Object.assign({}, depois, { ultAula: antes.ultAula })) && !erros.length, 'abrir a aba Fórmulas não muda o progresso; sem erro de JavaScript' + (erros.length ? ': ' + erros[0] : ''));
+    await ctx.close();
+  }
+
   console.log('\n== certificados conquistados antes das aulas novas (FIS18 e POR15)');
   {
     const pad = n => String(n).padStart(2, '0'), ids = (p, n) => [...Array(n)].map((_, i) => p + pad(i + 1));

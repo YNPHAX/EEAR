@@ -1188,7 +1188,7 @@
     h += `<div class="stack"><div class="eyebrow">${sig(m.m)} Aula ${nAula(m)} de ${aulasDe(m.m).length} · ${m.id} · incidência ${bolinhas(m.peso)} · ${fh(m.h)}</div><h1 class="h1">${m.t}</h1><div class="row"><span class="chip ${st.k}">${st.txt}</span>${r.tent ? `<span class="small muted">${esc(plural(r.tent, 'tentativa', 'tentativas'))} no quiz</span>` : ''}</div></div>`;
     const ofi = OFI[m.id] || [];
     const aps = APMOD[m.id] || [];
-    const abas = [['aula', 'Aula'], ['teoria', 'Teoria'], ['ex', 'Exemplos'], ['quiz', 'Quiz']].concat(apVisivel() ? [['ap', 'Apostila']] : [], [['prov', 'Provas'], ['cards', 'Cartões']]);
+    const abas = [['aula', 'Aula'], ['teoria', 'Teoria']].concat(formulasDe(m).length ? [['form', 'Fórmulas']] : [], [['ex', 'Exemplos'], ['quiz', 'Quiz']]).concat(apVisivel() ? [['ap', 'Apostila']] : [], [['prov', 'Provas'], ['cards', 'Cartões']]);
     h += `<div class="seg" role="group" aria-label="Partes da aula">${abas.map(a => `<button data-a="aba" data-aba="${a[0]}" aria-pressed="${a[0] === aba}">${a[1]}</button>`).join('')}</div>`;
     if (aba === 'aula') {
       h += blocoVideo(m) + blocoRoteiro(m);
@@ -1199,6 +1199,8 @@
         <div class="stack"><a class="vlink" href="${yt(busca + ' aula')}" target="_blank" rel="noopener">Aula: ${busca}</a><a class="vlink" href="${yt('EEAR ' + busca + ' questão resolvida')}" target="_blank" rel="noopener">Questões da EEAR resolvidas sobre o tema</a></div>
         <div class="row small">${CANAIS[m.m].map(cn => `<a href="${yt(cn + ' ' + busca)}" target="_blank" rel="noopener">${cn}</a>`).join('<span class="muted">·</span>')}</div></section>`;
       h += `<div class="row"><button class="btn pri" data-a="quizmod" data-id="${m.id}">Fazer o quiz (meta 80%)</button><button class="btn" data-a="aba" data-aba="ex">Ver exemplos resolvidos</button></div>`;
+    } else if (aba === 'form') {
+      h += blocoFormulas(m);
     } else if (aba === 'ex') {
       h += (m.ex || []).map((x, i) => `<section class="card"><div class="eyebrow">Exemplo ${i + 1}</div><div class="q-enun">${x[0]}</div><details class="rev"><summary>Ver resolução</summary><div class="teoria">${x[1]}</div></details></section>`).join('') || '<p class="empty">Sem exemplos neste módulo.</p>';
       h += `<div class="row"><button class="btn pri" data-a="quizmod" data-id="${m.id}">Fazer o quiz (meta 80%)</button></div>`;
@@ -2898,4 +2900,26 @@
   function apagadaAqui(id) { try { return !!localStorage.getItem(chave(APAGOU_K, id)); } catch (e) { return false; } }
   function marcarApagada(id) { try { localStorage.setItem(chave(APAGOU_K, id), String(Date.now())); } catch (e) { /* sem espaço */ } }
   function limparApagada(id) { try { if (localStorage.getItem(chave(APAGOU_K, id))) localStorage.removeItem(chave(APAGOU_K, id)); } catch (e) { /* ignora */ } }
+  /* Aba Fórmulas das aulas de Física: cada fórmula com o tipo (de onde vem o direito de escrever a igualdade),
+     a origem, onde é usada e os erros comuns. Os dados ficam em dados/formulas.js. */
+  const TIPOS_FORMULA = {
+    def: ['Definição', 'cria um conceito novo; não pode estar "errada", é uma convenção'],
+    exp: ['Experimental', 'resume medidas; diz como a natureza se comporta, não por quê'],
+    dem: ['Demonstrável', 'é deduzida de definições e leis anteriores'],
+    pri: ['Princípio', 'ponto de partida da teoria; aceito porque tudo o que vem dele concorda com a experiência']
+  };
+  function formulasDe(m) { const fx = (E.formulas || {})[m.id]; return Array.isArray(fx) ? fx : []; }
+  function blocoFormulas(m) {
+    const fx = formulasDe(m);
+    if (!fx.length) return '<p class="empty">Sem fórmulas explicadas neste módulo.</p>';
+    const usados = Object.keys(TIPOS_FORMULA).filter(t => fx.some(x => x.t === t));
+    let h = `<section class="card"><h2 class="h2">De onde vem cada fórmula</h2><p style="margin:0">Antes de decorar, pergunte de onde vem o direito de escrever a igualdade. Toda fórmula daqui é de um destes tipos:</p>
+      <ul class="small" style="margin:0;padding-left:1.2em">${usados.map(t => `<li><b>${TIPOS_FORMULA[t][0]}</b>: ${TIPOS_FORMULA[t][1]}.</li>`).join('')}</ul></section>`;
+    h += fx.map(x => {
+      const tp = TIPOS_FORMULA[x.t] || ['', ''];
+      return `<article class="card teoria b-${m.m}"><div class="row between"><h3>${x.n}</h3><span class="chip">${tp[0]}</span></div><div class="f">${x.f}</div>
+        <p><b>De onde vem.</b> ${x.de}</p><p><b>Onde é usada.</b> ${x.uso}</p><p><b>Erro comum.</b> ${x.erro}</p></article>`;
+    }).join('');
+    return h + `<div class="row"><button class="btn pri" data-a="quizmod" data-id="${m.id}">Fazer o quiz (meta 80%)</button></div>`;
+  }
 })();

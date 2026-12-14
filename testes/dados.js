@@ -69,6 +69,18 @@ function testarDados(E) {
   /* Questões oficiais de física moderna (efeito fotoelétrico, átomo de Bohr, fissão do urânio-235) ficam na aula FIS18. */
   const fm = [['cfs2-2025', 51], ['cfs2-2025', 68], ['cfs1-2025', 51]].filter(([p, n]) => (E.provas.find(x => x.id === p) || { q: [] }).q.some(q => q.n === n && q.mod === 'FIS18'));
   ok(fm.length === 3, `questões oficiais de física moderna ligadas à aula FIS18 (${fm.length} de 3)`);
+  /* Fórmulas explicadas: cada uma ligada a uma aula de Física, com tipo válido e os quatro textos; só HTML simples. */
+  const fxRuins = [];
+  for (const [id, lista] of Object.entries(E.formulas || {})) {
+    const m = E.modulos.find(x => x.id === id);
+    if (!m || m.m !== 'fis' || !Array.isArray(lista) || !lista.length) { fxRuins.push(id); continue; }
+    lista.forEach((x, i) => {
+      const textos = [x.n, x.f, x.de, x.uso, x.erro];
+      if (!['def', 'exp', 'dem', 'pri'].includes(x.t) || !textos.every(t => typeof t === 'string' && t.trim()) || textos.some(t => /<(?!\/?(b|i|sub|sup|br)>)[A-Za-z\/!?]/.test(t))) fxRuins.push(`${id}~${i}`);
+    });
+  }
+  const nFx = Object.values(E.formulas || {}).reduce((a, l) => a + (Array.isArray(l) ? l.length : 0), 0);
+  ok(nFx >= 40 && !fxRuins.length, `${nFx} fórmulas explicadas, cada uma numa aula de Física, com tipo, origem, uso e erro comum` + (fxRuins.length ? ': ' + fxRuins.slice(0, 8).join(', ') : ''));
   /* curso/app.js é a montagem de curso/app/ (web/montar_app.py): os dois não podem divergir. */
   const pasta = path.join(RAIZ, 'curso', 'app'), partes = fs.readdirSync(pasta).filter(f => f.endsWith('.js')).sort();
   const montado = '/* Missão EEAR — app do curso (sem dependências). */\n(function () {\n' + partes.map(f => fs.readFileSync(path.join(pasta, f), 'utf8')).join('') + '})();\n';

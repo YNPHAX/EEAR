@@ -12,7 +12,9 @@
    id, nome ("CFS 1/2025"), data (aaaa-mm-dd), min (duração em minutos), fonte (URL do PDF),
    textos ({T1: '<div class="txt">…</div>'}) e q: [{n, m, mod, t, e, o: [A, B, C, D], c, r, anulada}],
    em que n é o número da questão na prova, mod o módulo do curso, t o texto de apoio,
-   c o índice da alternativa do gabarito oficial e r um comentário. As alternativas mantêm a ordem original. */
+   c o índice da alternativa do gabarito oficial e r um comentário. As alternativas mantêm a ordem original.
+
+   Fórmulas explicadas (aba Fórmulas das aulas de Física) ficam em dados/formulas.js: EEAR.formulas = {FIS02: [...]}. */
 window.EEAR = {
   materias: {
     por: { nome: "Língua Portuguesa", curto: "Português", sigla: "POR" },
@@ -30,6 +32,7 @@ window.EEAR = {
   modulos: [],
   provas: [],
   videos: {},
+  formulas: {},
   add: function (m) { this.modulos.push(m); },
   addProva: function (p) { this.provas.push(p); }
 };
