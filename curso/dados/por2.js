@@ -102,7 +102,7 @@ EEAR.add({
 <h3>Vozes verbais</h3>
 <ul>
 <li><b>Ativa</b>: o sujeito pratica a ação. <i>O piloto conduziu o avião.</i></li>
-<li><b>Passiva analítica</b>: ser + particípio, com agente. <i>O avião foi conduzido pelo piloto.</i></li>
+<li><b>Passiva analítica</b>: ser + particípio, com agente expresso ou não. <i>O avião foi conduzido pelo piloto.</i></li>
 <li><b>Passiva sintética</b>: verbo transitivo direto + <b>se</b> (pronome apassivador). <i>Vendem-se casas.</i> (= casas são vendidas; o verbo concorda com "casas").</li>
 <li><b>Reflexiva</b>: o sujeito pratica e sofre a ação. <i>O cadete feriu-se.</i></li>
 </ul>
@@ -112,7 +112,7 @@ EEAR.add({
 <p class="dica">"Se eu vir" (ver) e "se eu vier" (vir) é a pegadinha clássica. Outra: o imperativo afirmativo de tu e vós vem do presente do indicativo sem o s; o resto vem do subjuntivo.</p>`,
   ex: [
     ['Passe para a voz passiva: "Os mecânicos revisarão o motor."', '<p>"O motor <b>será revisado</b> pelos mecânicos." O futuro do presente (revisarão) vai para o verbo ser (será).</p>'],
-    ['Complete: "Quando eu (ver) o resultado, te aviso."', '<p>Futuro do subjuntivo de ver: "Quando eu <b>vir</b> o resultado".</p>'],
+    ['Complete: "Quando eu (ver) o resultado, aviso você."', '<p>Futuro do subjuntivo de ver: "Quando eu <b>vir</b> o resultado".</p>'],
     ['"Aluga-se apartamentos" está correto?', '<p>Não. É passiva sintética: "apartamentos" é o sujeito, então o verbo vai ao plural: "<b>Alugam-se</b> apartamentos".</p>']
   ],
   q: [
@@ -185,7 +185,7 @@ EEAR.add({
     ['Em "Estudou bastante; deve, pois, ser aprovado", a conjunção "pois" tem valor', ['explicativo.', 'conclusivo.', 'adversativo.', 'causal.'], 1, '"Pois" depois do verbo e entre vírgulas é conclusivo (= portanto).'],
     ['A conjunção destacada exprime concessão em', ['<u>Se</u> chover, a decolagem atrasa.', '<u>Embora</u> estivesse nublado, o voo saiu.', '<u>Como</u> estava nublado, o voo atrasou.', '<u>Quando</u> o sol saiu, o voo partiu.'], 1, '"Embora" é concessiva. As outras são condicional, causal e temporal.'],
     ['A substituição mantém o sentido original em', ['"Saí cedo, mas perdi o ônibus" → Saí cedo, portanto perdi o ônibus.', '"Não fui porque chovia" → Não fui, contudo chovia.', '"Treinou, contudo não venceu" → Treinou, todavia não venceu.', '"Se estudar, passará" → Embora estude, passará.'], 2, 'Contudo e todavia são adversativas: o sentido se mantém. As demais trocam a relação lógica.'],
-    ['Em "À medida que o avião subia, a temperatura caía", a oração destacada expressa', ['causa.', 'proporção.', 'finalidade.', 'concessão.'], 1, '"À medida que" é conjunção proporcional.'],
+    ['Em "<u>À medida que o avião subia</u>, a temperatura caía", a oração destacada expressa', ['causa.', 'proporção.', 'finalidade.', 'concessão.'], 1, '"À medida que" é conjunção proporcional.'],
     ['Há contração de preposição com artigo em', ['Fui ao hangar.', 'Saí do hangar.', 'Ele foi a Brasília.', 'Estava entre amigos.'], 1, '"Do" = de + o, com perda de fonema (contração). "Ao" = a + o é combinação, sem perda.'],
     ['A palavra destacada é advérbio de intensidade em', ['Ele chegou <u>cedo</u>.', 'A prova foi <u>muito</u> difícil.', 'Moro <u>perto</u> da escola.', '<u>Talvez</u> chova.'], 1, '"Muito" intensifica o adjetivo "difícil". Cedo: tempo; perto: lugar; talvez: dúvida.'],
     ['Em "Falou tão baixo que ninguém ouviu", a oração "que ninguém ouviu" é', ['causal.', 'final.', 'consecutiva.', 'comparativa.'], 2, 'O "que" depois de "tão" introduz a consequência.'],
@@ -213,12 +213,12 @@ EEAR.add({
 <ul>
 <li><b>Simples</b> (um núcleo) e <b>composto</b> (dois ou mais): <i>O piloto e o copiloto chegaram.</i></li>
 <li><b>Oculto</b> (desinencial): identificado pela terminação do verbo: <i>Chegamos cedo</i> (nós).</li>
-<li><b>Indeterminado</b>: verbo na 3ª pessoa do plural sem referente (<i>Roubaram meu carro</i>) ou verbo intransitivo/transitivo indireto + <b>se</b> (<i>Precisa-se de mecânicos. Vive-se bem aqui.</i>). O verbo fica no singular.</li>
+<li><b>Indeterminado</b>: verbo na 3ª pessoa do plural sem referente (<i>Roubaram meu carro</i>) ou verbo intransitivo/transitivo indireto + <b>se</b> (<i>Precisa-se de mecânicos. Vive-se bem aqui.</i>). Nesta segunda forma, com <b>se</b>, o verbo fica no singular.</li>
 <li><b>Oração sem sujeito</b>: <b>haver</b> no sentido de existir (<i>Havia muitos candidatos</i>), <b>haver/fazer</b> indicando tempo (<i>Faz dois anos</i>), fenômenos da natureza (<i>Choveu muito</i>), <b>ser</b> em horas e datas (<i>São dez horas</i>). Esses verbos ficam no singular (exceto ser).</li>
 </ul>
 <h4>Predicado</h4>
 <ul>
-<li><b>Verbal</b>: núcleo é verbo de ação. <i>O avião decolou.</i></li>
+<li><b>Verbal</b>: o núcleo é um verbo significativo (de ação, fenômeno, desejo etc.), e não um verbo de ligação. <i>O avião decolou.</i></li>
 <li><b>Nominal</b>: verbo de ligação (ser, estar, parecer, permanecer, ficar, continuar, andar) + predicativo do sujeito. <i>O céu está limpo.</i></li>
 <li><b>Verbo-nominal</b>: dois núcleos, um verbo e um predicativo. <i>Os cadetes chegaram <b>cansados</b>.</i> <i>Elegeram-no <b>presidente</b>.</i> (predicativo do objeto)</li>
 </ul>
@@ -266,7 +266,7 @@ EEAR.add({
     ['Sujeito indeterminado: duas formas', '3ª pessoa do plural sem referente; ou VI/VTI + se (verbo no singular).'],
     ['Orações sem sujeito', 'Haver = existir; haver/fazer tempo; fenômenos naturais; ser em horas e datas.'],
     ['Verbos de ligação', 'Ser, estar, parecer, permanecer, ficar, continuar, andar, tornar-se.'],
-    ['Predicado verbo-nominal', 'Verbo de ação + predicativo: Chegaram cansados.'],
+    ['Predicado verbo-nominal', 'Verbo significativo (não de ligação) + predicativo: Chegaram cansados.'],
     ['Complemento nominal x adjunto adnominal', 'CN: sentido passivo (defesa da pátria). AA: agente ou posse (decisão do juiz).'],
     ['Agente da passiva', 'Quem pratica a ação na voz passiva, introduzido por "por" ou "de".'],
     ['Aposto x vocativo', 'Aposto explica um termo. Vocativo é chamamento, sem função na oração.'],
@@ -312,11 +312,11 @@ EEAR.add({
     ['Desenvolva e classifique: "Saindo cedo, chegaremos a tempo."', '<p>"Se sairmos cedo": <b>adverbial condicional reduzida de gerúndio</b>.</p>']
   ],
   q: [
-    ['Em "É necessário que todos cheguem cedo", a oração destacada é subordinada substantiva', ['objetiva direta.', 'subjetiva.', 'predicativa.', 'completiva nominal.'], 1, 'A oração funciona como sujeito de "é necessário": subjetiva.'],
+    ['Em "É necessário <u>que todos cheguem cedo</u>", a oração destacada é subordinada substantiva', ['objetiva direta.', 'subjetiva.', 'predicativa.', 'completiva nominal.'], 1, 'A oração funciona como sujeito de "é necessário": subjetiva.'],
     ['Em "Tenho certeza de que serei aprovado", a oração "de que serei aprovado" é', ['objetiva indireta.', 'completiva nominal.', 'adjetiva restritiva.', 'adverbial causal.'], 1, 'Completa o substantivo "certeza": completiva nominal.'],
     ['A oração adjetiva é explicativa em', ['O livro que comprei é ótimo.', 'Os pilotos que treinam muito são melhores.', 'O Sol, que é uma estrela, ilumina a Terra.', 'A cidade em que moro é tranquila.'], 2, 'Entre vírgulas e com informação válida para o todo ("o Sol é uma estrela"): explicativa.'],
     ['"Os soldados, que estavam exaustos, dormiram cedo." Pode-se afirmar que', ['apenas alguns soldados estavam exaustos.', 'todos os soldados estavam exaustos.', 'nenhum soldado dormiu cedo.', 'a oração é restritiva.'], 1, 'A adjetiva explicativa (com vírgulas) generaliza: todos estavam exaustos.'],
-    ['Em "Lembre-se de que a prova começa às 13h", a oração destacada é', ['objetiva indireta.', 'objetiva direta.', 'subjetiva.', 'apositiva.'], 0, '"Lembrar-se de algo": a oração é o objeto indireto, introduzido pela preposição "de".'],
+    ['Em "Lembre-se <u>de que a prova começa às 13h</u>", a oração destacada é', ['objetiva indireta.', 'objetiva direta.', 'subjetiva.', 'apositiva.'], 0, '"Lembrar-se de algo": a oração é o objeto indireto, introduzido pela preposição "de".'],
     ['"Ao terminar a prova, revise o gabarito." A oração reduzida expressa', ['causa.', 'tempo.', 'finalidade.', 'concessão.'], 1, '"Ao terminar" = quando terminar: temporal reduzida de infinitivo.'],
     ['Classifique a oração destacada em "Estudou tanto <u>que passou em primeiro lugar</u>".', ['causal', 'consecutiva', 'final', 'comparativa'], 1, '"Tanto… que" indica consequência: oração consecutiva.'],
     ['Há oração coordenada sindética adversativa em', ['Estudou e passou.', 'Estudou, mas não passou.', 'Ou estuda, ou trabalha.', 'Estudou, logo passou.'], 1, '"Mas" introduz oposição: adversativa.'],

@@ -9,16 +9,16 @@ EEAR.add({
 <tr><td>Second</td><td>if + past, would + verbo</td><td>situação hipotética ou improvável no presente/futuro</td><td>If I had wings, I would fly.</td></tr>
 </tbody></table></div>
 <ul>
-<li>Na second conditional, com <i>to be</i>, usa-se <b>were</b> para todas as pessoas: <i>If I <b>were</b> you, I would study more.</i></li>
+<li>Na second conditional, com <i>to be</i>, a norma formal usa <b>were</b> para todas as pessoas: <i>If I <b>were</b> you, I would study more.</i> Na fala informal também se ouve <i>was</i> com I/he/she/it.</li>
 <li>A oração com <b>if</b> pode vir depois: <i>I would travel if I had money</i> (sem vírgula).</li>
-<li>Nunca use <b>will</b> ou <b>would</b> na oração do <i>if</i>.</li>
+<li>Nesses três tipos, não use <b>will</b> nem <b>would</b> na oração do <i>if</i> para indicar tempo futuro ou hipótese. (Pedidos corteses, como <i>if you would follow me</i>, são outro uso.)</li>
 <li><b>Unless</b> = if not: <i><b>Unless</b> you hurry, you will miss the bus</i> (= If you don't hurry).</li>
 </ul>
 <p class="dica">Ache primeiro o tempo do verbo na oração com <i>if</i>: presente costuma indicar zero ou first conditional; passado costuma indicar second conditional.</p>`,
   ex: [
     ['Complete: "If I ___ (have) more time, I ___ (learn) to fly."', '<p>Hipótese no presente: "If I <b>had</b> more time, I <b>would learn</b> to fly." (second conditional)</p>'],
     ['Reescreva com unless: "If you don\'t practice, you won\'t improve."', '<p>"<b>Unless</b> you practice, you won\'t improve."</p>'],
-    ['"I didn\'t buy the ticket. Now it\'s sold out." Expresse arrependimento com wish.', '<p>"I wish I <b>had bought</b> the ticket." (wish + past perfect)</p>']
+    ['Complete: "If you ___ (mix) blue and yellow, you ___ (get) green."', '<p>Verdade geral: "If you <b>mix</b> blue and yellow, you <b>get</b> green." (zero conditional: present + present)</p>']
   ],
   q: [
     ['"If it ___ tomorrow, we will cancel the training."', ['rains', 'will rain', 'rained', 'would rain'], 0, 'First conditional: if + present, will + verbo.'],
@@ -26,6 +26,11 @@ EEAR.add({
     ['"If you heat water to 100°C, it ___."', ['boils', 'will boiled', 'would boil', 'boiled'], 0, 'Verdade científica: zero conditional (present + present).'],
     ['"___ you study, you won\'t pass the exam."', ['If', 'Unless', 'When', 'Because'], 1, 'Unless = if not: se você não estudar, não vai passar.'],
     ['"What would you do if you ___ the lottery?"', ['win', 'won', 'will win', 'would win'], 1, 'Second conditional: if + past (won).'],
+    ['"If the engine ___ too hot, the red light turns on. It always works this way."', ['will get', 'gets', 'would get', 'getting'], 1, 'Fato que sempre se repete: zero conditional (if + present, present).'],
+    ['"If she ___ English, she would apply for the job abroad."', ['speaks', 'will speak', 'has spoken', 'spoke'], 3, '"Would apply" indica second conditional: if + past (spoke).'],
+    ['Choose the sentence equivalent to "Unless you have your ID, you can\'t enter the base."', ['If you don\'t have your ID, you can\'t enter the base.', 'If you have your ID, you can\'t enter the base.', 'You can enter the base because you don\'t have your ID.', 'You can\'t enter the base even if you have your ID.'], 0, 'Unless = if not: sem o documento, não se pode entrar.'],
+    ['The sentence "If I had a map, I would show you the way" means that the speaker', ['has a map now.', 'had a map yesterday.', 'doesn\'t have a map now.', 'will get a map soon.'], 2, 'A second conditional apresenta uma hipótese contrária à situação presente: a pessoa não tem o mapa. O "had" não indica tempo passado.'],
+    ['Choose the correct sentence.', ['If they will arrive early, we will start the meeting.', 'If they arriving early, we will start the meeting.', 'If they arrive early, we would started the meeting.', 'If they arrive early, we will start the meeting.'], 3, 'First conditional: if + simple present (arrive), will + verbo base (will start).']
   ],
   fc: [
     ['First conditional', 'If + present, will + verbo.'],
@@ -60,7 +65,12 @@ EEAR.add({
     ['Passive form of "They are painting the hangar":', ['The hangar is painted.', 'The hangar is being painted.', 'The hangar was painting.', 'The hangar has painted.'], 1, 'Present continuous na passiva: is being + particípio.'],
     ['"The tickets ___ already ___." (present perfect, passive)', ['have / sold', 'have / been sold', 'has / be sold', 'are / sold'], 1, 'Present perfect passivo: have been + particípio.'],
     ['"The report must ___ by Friday."', ['finish', 'be finished', 'finished', 'being finished'], 1, 'Modal na passiva: modal + be + particípio.'],
-    ['"English ___ in many countries."', ['speaks', 'is spoken', 'is speaking', 'spoke'], 1, 'Passiva no presente: is + particípio.']
+    ['"English ___ in many countries."', ['speaks', 'is spoken', 'is speaking', 'spoke'], 1, 'Passiva no presente: is + particípio.'],
+    ['"The runway ___ last night, so the planes can land this morning."', ['repaired', 'is repaired', 'was repaired', 'was repairing'], 2, '"Last night" pede passado, e a pista sofre a ação: was + particípio (repaired).'],
+    ['Passive form of "The instructor will correct the tests":', ['The tests will be corrected by the instructor.', 'The tests will correct by the instructor.', 'The tests are corrected by the instructor.', 'The instructor will be corrected by the tests.'], 0, 'Futuro na passiva: will be + particípio. O objeto da ativa (the tests) vira sujeito.'],
+    ['"When we arrived, the aircraft ___ by two mechanics."', ['was inspecting', 'inspected', 'is being inspected', 'was being inspected'], 3, 'Ação em andamento no passado, com agente introduzido por by: was being + particípio.'],
+    ['Active form of "The letter was written by Ana":', ['Ana writes the letter.', 'Ana was written the letter.', 'Ana wrote the letter.', 'Ana has written the letter.'], 2, '"Was written" é passiva no simple past; na ativa, o agente vira sujeito e o verbo fica no simple past: wrote.'],
+    ['In which sentence is the verb in the passive voice?', ['The pilot has landed the plane.', 'The doors are closed by the crew before takeoff.', 'The crew is closing the doors.', 'The cadets were running in the rain.'], 1, '"Are closed by the crew" traz to be + particípio e agente com by. Nas demais, o sujeito pratica a ação.']
   ],
   fc: [
     ['Passiva: estrutura', 'To be no tempo da ativa + past participle.'],
@@ -96,7 +106,7 @@ EEAR.add({
 <tr><td colspan="2"><b>a lot of / lots of / some / any / enough / no</b>: servem para os dois</td></tr>
 </tbody></table></div>
 <p><b>How many</b> + contável; <b>how much</b> + incontável ou preço. <b>Too</b> + adjetivo = demais (<i>too hot</i>); adjetivo + <b>enough</b> = suficiente (<i>old enough</i>); <b>enough</b> + substantivo (<i>enough time</i>).</p>
-<p class="dica">"Despite" e "in spite of" nunca vêm seguidos de sujeito + verbo. Se depois vier uma oração, a resposta é "although".</p>`,
+<p class="dica">"Despite" e "in spite of" não vêm seguidos diretamente de sujeito + verbo (nesse caso, usa-se "the fact that": <i>despite the fact that it was raining</i>). Se a ideia for de contraste e depois vier uma oração, use "although".</p>`,
   ex: [
     ['Complete: "The meeting is ___ Monday ___ 9 a.m. ___ March."', '<p><b>on</b> Monday, <b>at</b> 9 a.m., <b>in</b> March.</p>'],
     ['Reescreva com despite: "Although he was sick, he went to work."', '<p>"<b>Despite</b> being sick, he went to work." (ou "Despite his illness…")</p>'],
@@ -110,9 +120,9 @@ EEAR.add({
     ['"The game was cancelled ___ the rain."', ['because', 'because of', 'although', 'so'], 1, 'Antes de substantivo: because of.'],
     ['"How ___ water do you drink a day?"', ['many', 'much', 'few', 'a few'], 1, '"Water" é incontável: how much.'],
     ['"I have ___ friends here, so I never feel lonely."', ['few', 'a few', 'little', 'a little'], 1, '"A few" = alguns (sentido positivo, com contáveis).'],
-    ['"She is not ___ to drive. She is only 15."', ['enough old', 'old enough', 'too old', 'too much old'], 1, 'Adjetivo + enough: old enough.'],
+    ['"She is only 15, so she can\'t drive yet. She is not ___ to drive."', ['enough old', 'old enough', 'too old', 'too much old'], 1, 'Adjetivo + enough: old enough.'],
     ['"He studied hard; ___, he passed the exam."', ['however', 'therefore', 'although', 'despite'], 1, 'Consequência: therefore (portanto).'],
-    ['"The passengers are ___ the plane."', ['in', 'on', 'at', 'by'], 1, 'Para avião, ônibus e trem usa-se "on".']
+    ['"The passengers are already ___ board the plane."', ['in', 'on', 'at', 'by'], 1, '"On board" = a bordo. Com transporte coletivo, o uso mais comum também é "on": on the plane, on the bus, on the train.']
   ],
   fc: [
     ['at / on / in (tempo)', 'At: horas. On: dias e datas. In: meses, anos, estações.'],
@@ -185,9 +195,9 @@ EEAR.add({
     ['"Don\'t give ___! You can pass the exam."', ['up', 'off', 'on', 'out'], 0, '"Give up" = desistir.'],
     ['The opposite of "careful" is', ['uncareful', 'careless', 'discareful', 'carefulness'], 1, 'O sufixo -less indica ausência: careless (descuidado).'],
     ['"I remember ___ the door, but now it\'s open!" (I have a memory of the action)', ['to lock', 'locking', 'lock', 'locked'], 1, '"Remember + -ing" = lembrar de ter feito.'],
-    ['"We have run ___ of fuel." means that', ['we have a lot of fuel.', 'we have no more fuel.', 'we are buying fuel.', 'the fuel is expensive.'], 1, '"Run out of" = ficar sem.'],
+    ['"We have run out of fuel." means that', ['we have a lot of fuel.', 'we have no more fuel.', 'we are buying fuel.', 'the fuel is expensive.'], 1, '"Run out of" = ficar sem.'],
     ['Choose the correct imperative form.', ['You to check your answers.', 'Check your answers.', 'Checking your answers.', 'Checked your answers.'], 1, 'O imperativo afirmativo usa o verbo na forma base.'],
-    ['"It is essential that every candidate ___ on time."', ['is', 'be', 'was', 'being'], 1, 'No subjuntivo formal, após expressões de necessidade/recomendação, usa-se a forma base: be.']
+    ['Complete with the formal subjunctive: "It is essential that every candidate ___ on time."', ['is', 'be', 'was', 'being'], 1, 'No subjuntivo formal, após expressões de necessidade/recomendação, usa-se a forma base: be.']
   ],
   fc: [
     ['Verbos + -ing', 'Enjoy, avoid, finish, mind, suggest, keep, practice, consider.'],
@@ -220,16 +230,21 @@ EEAR.add({
 <p><b>will be + -ing</b>: ação em andamento em determinado momento futuro: <i>This time tomorrow, we <b>will be flying</b>.</i></p>
 <p class="dica">Monte a linha do tempo. Se uma ação já tinha terminado antes de outra no passado, use past perfect. Se o marco é futuro e algo estará concluído antes dele, use future perfect.</p>`,
   ex: [
-    ['Complete: "When I reached the gate, the aircraft ___ already ___."', '<p><b>had already departed</b>: a partida ocorreu antes de eu chegar ao portão.</p>'],
-    ['Complete: "By 2030, she ___ the required flight hours."', '<p><b>will have completed</b>: ação concluída antes de um marco futuro.</p>'],
-    ['"He was tired because he ___ all morning."', '<p><b>had been working</b>: duração anterior a outro ponto no passado.</p>']
+    ['Complete: "When I reached the gate, the aircraft ___ already ___ (depart)."', '<p><b>had already departed</b>: a partida ocorreu antes de eu chegar ao portão.</p>'],
+    ['Complete: "By 2030, she ___ (complete) the required flight hours."', '<p><b>will have completed</b>: ação concluída antes de um marco futuro.</p>'],
+    ['Complete: "He was tired because he ___ (work) all morning."', '<p><b>had been working</b>: duração anterior a outro ponto no passado.</p>']
   ],
   q: [
-    ['"When the controller called, the pilot ___ the message."', ['already received', 'had already received', 'has already received', 'will receive'], 1, 'A recepção aconteceu antes de outra ação passada: past perfect.'],
+    ['"By the time the controller called, the pilot ___ the message."', ['already received', 'had already received', 'has already received', 'will receive'], 1, 'A recepção aconteceu antes de outra ação passada: past perfect.'],
     ['"She ___ for the EEAR for three hours, so she needs a break."', ['has been studying', 'had study', 'will have studied', 'studies'], 0, 'Duração ligada ao presente: present perfect continuous.'],
     ['"By next Friday, we ___ the report."', ['finish', 'finished', 'will have finished', 'had finished'], 2, 'Conclusão antes de um marco futuro: future perfect.'],
-    ['"This time tomorrow, they ___ to Recife."', ['will be flying', 'have flown', 'had flown', 'fly'], 0, 'Ação em andamento em um momento futuro: future continuous.'],
-    ['"Before the inspection began, the team ___ for several hours."', ['has worked', 'had been working', 'will work', 'works'], 1, 'Duração anterior a um ponto passado: past perfect continuous.']
+    ['"This time tomorrow, they ___ to Recife." (action in progress)', ['will be flying', 'have flown', 'had flown', 'fly'], 0, 'Ação em andamento em um momento futuro: future continuous.'],
+    ['"Before the inspection began, the team ___ for several hours."', ['has worked', 'had been working', 'will work', 'works'], 1, 'Duração anterior a um ponto passado: past perfect continuous.'],
+    ['"They ___ in Natal for ten years when they moved to Recife."', ['have lived', 'will have lived', 'had lived', 'live'], 2, 'Os dez anos em Natal vieram antes de outra ação passada (moved): past perfect.'],
+    ['"The cadets are tired because they ___ since six o\'clock this morning."', ['have been marching', 'will be marching', 'had marched', 'march'], 0, '"Since" marca o início de uma ação que se prolonga até o presente (are tired): present perfect continuous.'],
+    ['"By the end of next month, the school ___ all the new computers."', ['has installed', 'had installed', 'installed', 'will have installed'], 3, 'A ação estará concluída antes de um marco futuro: future perfect.'],
+    ['In "The guests had left when I arrived", which action happened first?', ['The speaker arrived.', 'The guests left.', 'Both happened at the same time.', 'The sentence does not show the order.'], 1, 'O past perfect (had left) indica a ação anterior; o simple past (arrived), a posterior.'],
+    ['"Don\'t call me at nine tonight. I ___ dinner with my family at that time."', ['was having', 'have had', 'will be having', 'had been having'], 2, 'Ação em andamento em um momento definido do futuro: future continuous.']
   ],
   fc: [
     ['Past perfect', 'Had + participle: ação anterior a outra no passado.'],
@@ -270,11 +285,16 @@ EEAR.add({
     ['Dê ênfase a "I understand the rule".', '<p><b>I do understand the rule.</b></p>']
   ],
   q: [
-    ['Direct: "I am tired." Reported: She said that she ___ tired.', ['is', 'was', 'has been', 'will be'], 1, 'Simple present recua para simple past.'],
-    ['Direct: "I will call you tomorrow." Reported: He said he ___ me ___.', ['will call / tomorrow', 'would call / the next day', 'would call / yesterday', 'called / tomorrow'], 1, 'Will → would; tomorrow → the next day.'],
+    ['Direct: "I am tired." Reported (with backshift): She said that she ___ tired.', ['is', 'was', 'has been', 'will be'], 1, 'Com backshift, o simple present recua para simple past.'],
+    ['Direct: "I will call you tomorrow." Reported (one week later): He said he ___ me ___.', ['will call / tomorrow', 'would call / the next day', 'would call / yesterday', 'called / tomorrow'], 1, 'Will → would; como o relato é feito uma semana depois, tomorrow → the next day.'],
     ['Direct: "Where do you work?" Reported: She asked me ___.', ['where do I work', 'where I worked', 'where did I work', 'where I work did'], 1, 'Pergunta indireta usa ordem afirmativa e não usa do/did.'],
-    ['"The cadet blamed ___ for the mistake."', ['him', 'his', 'himself', 'he'], 2, 'Sujeito e objeto são a mesma pessoa: voz/construção reflexiva.'],
-    ['Choose the emphatic sentence.', ['She knows the rule.', 'She does know the rule.', 'She is knowing the rule.', 'She do knows the rule.'], 1, 'Ênfase no presente: does + verbo base.']
+    ['"The cadet knew the mistake was his own, so he blamed ___ for it."', ['him', 'his', 'himself', 'he'], 2, 'Sujeito e objeto são a mesma pessoa: voz/construção reflexiva.'],
+    ['Choose the emphatic sentence.', ['She knows the rule.', 'She does know the rule.', 'She is knowing the rule.', 'She do knows the rule.'], 1, 'Ênfase no presente: does + verbo base.'],
+    ['Direct: "Don\'t touch the panel." Reported: The instructor told us ___ the panel.', ['don\'t touch', 'not touching', 'to not touched', 'not to touch'], 3, 'Ordem negativa no indireto: told + objeto + not to + verbo.'],
+    ['Direct: "Do you need help?" Reported: He asked me ___ help.', ['if I needed', 'do I need', 'if did I need', 'that I needed'], 0, 'Pergunta sim/não: if/whether + ordem afirmativa, sem do/did, com o verbo recuado para o passado.'],
+    ['"She ___ me that the meeting had finished."', ['said', 'told', 'spoke', 'talked'], 1, '"Tell" recebe objeto pessoal direto (told me). Com "say", seria "said to me" ou apenas "said that".'],
+    ['In which sentence is the pronoun reflexive, not emphatic?', ['The director himself opened the door.', 'I myself wrote the report.', 'The girl hurt herself during the game.', 'The president herself answered the letter.'], 2, 'Em "hurt herself", o pronome é objeto do verbo e retoma o sujeito. Nas demais, ele só reforça o sujeito e pode ser retirado.'],
+    ['Complete with the emphatic form: "You\'re wrong. He ___ the form yesterday; I saw him do it."', ['did signed', 'does sign', 'do sign', 'did sign'], 3, 'Ênfase no passado: did + verbo base (did sign).']
   ],
   fc: [
     ['Reported: will', 'Vira would quando há backshift.'],
@@ -326,7 +346,11 @@ EEAR.add({
     ['"The briefing was so ___ that the cadets became ___."', ['confused / confusing', 'confusing / confused', 'confuse / confused', 'confusing / confuse'], 1, '-ing causa a sensação; -ed descreve quem a sente.'],
     ['"The runway was wet; ___, the aircraft landed safely."', ['therefore', 'however', 'for example', 'because'], 1, 'Há contraste entre pista molhada e pouso seguro: however.'],
     ['Which sentence contains coordination?', ['I stayed because it rained.', 'I studied, and I passed.', 'When he arrived, we left.', 'The pilot who called is here.'], 1, 'Duas orações independentes ligadas por "and": coordenação.'],
-    ['"You didn\'t miss the briefing, did you?" "___, I didn\'t."', ['Yes', 'No', 'So', 'Either'], 1, 'A resposta negativa é "No, I didn\'t".']
+    ['"You didn\'t miss the briefing, did you?" "___, I didn\'t."', ['Yes', 'No', 'So', 'Either'], 1, 'A resposta negativa é "No, I didn\'t".'],
+    ['"There are two exits, but ___ of them is open: both are locked."', ['neither', 'either', 'both', 'every'], 0, '"Neither" = nenhum dos dois. As duas saídas estão trancadas.'],
+    ['"Today is Ana\'s ___ birthday: she is turning 21."', ['twenty-one', 'twenty-oneth', 'twenty-first', 'twentieth-first'], 2, 'Aniversário pede ordinal. Em números compostos, só o último elemento vai para a forma ordinal: twenty-first.'],
+    ['"The pilot ___ voice we heard on the radio is my brother."', ['who', 'which', 'that', 'whose'], 3, '"Whose" indica posse (a voz do piloto) e vem antes do substantivo.'],
+    ['In "The radio failed; consequently, the pilot returned to the base", the word "consequently" expresses', ['contrast.', 'result.', 'example.', 'addition.'], 1, '"Consequently" introduz a consequência: o piloto voltou porque o rádio falhou.']
   ],
   fc: [
     ['each x every', 'Each: individualmente. Every: todos do grupo, com singular.'],
