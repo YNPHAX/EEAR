@@ -84,12 +84,14 @@ EEAR.add({
   q: [
     ['"Yesterday the pilot ___ the plane to Brasília."', ['fly', 'flied', 'flew', 'flown'], 2, 'Fly é irregular: fly – flew – flown. "Yesterday" pede simple past.'],
     ['"___ you ___ the news last night?"', ['Did / saw', 'Did / see', 'Do / saw', 'Were / see'], 1, 'Pergunta no simple past: Did + verbo base (see).'],
-    ['"She ___ dinner when I arrived."', ['cooked', 'was cooking', 'cooks', 'is cooking'], 1, 'Ação em andamento interrompida por outra: past continuous.'],
+    ['"She ___ dinner when I arrived."', ['has cooked', 'was cooking', 'cooks', 'is cooking'], 1, 'Ação em andamento interrompida por outra: past continuous.'],
     ['Choose the correct sentence.', ['He didn\'t went to class.', 'He didn\'t go to class.', 'He doesn\'t went to class.', 'He not went to class.'], 1, 'Depois de didn\'t o verbo fica na forma base: go.'],
     ['The past and past participle of "write" are', ['wrote / written', 'writed / writed', 'wrote / wrote', 'written / wrote'], 0, 'Write – wrote – written.'],
-    ['"While I ___ the report, my computer crashed."', ['wrote', 'was writing', 'write', 'have written'], 1, '"While" introduz a ação longa em andamento: past continuous.'],
+    ['"While I ___ the report, my computer crashed."', ['am writing', 'was writing', 'write', 'have written'], 1, '"While" introduz a ação longa em andamento: past continuous.'],
     ['"We ___ at the airport two hours ago."', ['are', 'were', 'was', 'have been'], 1, '"Two hours ago" pede simple past; com we: were.'],
-    ['The past of "teach", "buy" and "think" is', ['teached, buyed, thinked', 'taught, bought, thought', 'taught, buyed, thought', 'teached, bought, thought'], 1, 'Os três são irregulares terminados em -ought/-aught: taught, bought, thought.']
+    ['The past of "teach", "buy" and "think" is', ['teached, buyed, thinked', 'taught, bought, thought', 'taught, buyed, thought', 'teached, bought, thought'], 1, 'Os três são irregulares terminados em -ought/-aught: taught, bought, thought.'],
+    ['Choose the correct question for the answer "She left the base at six o\'clock."', ['What time did she left the base?', 'What time she left the base?', 'What time did she leave the base?', 'What time was she leave the base?'], 2, 'Pergunta no simple past: What time + did + sujeito + verbo base (leave). Com did, o verbo não fica no passado.'],
+    ['<div class="txt">The cadets were crossing the yard when the storm began. They ran to the hangar and waited there for an hour.</div>According to the text, when the storm began, the cadets', ['were inside the hangar.', 'had already left the base.', 'were waiting for the rain to stop.', 'were on their way across the yard.'], 3, '"Were crossing" (past continuous) mostra a ação em andamento quando a tempestade começou. Correr para o hangar e esperar lá aconteceram depois.']
   ],
   fc: [
     ['Simple past: auxiliar', 'Did / didn\'t + verbo base.'],
@@ -118,7 +120,7 @@ EEAR.add({
 <li><i>The plane has <b>just</b> landed.</i></li>
 </ul>
 <h3>Present perfect x simple past</h3>
-<p>Com tempo passado definido (<i>yesterday, last year, in 2015, ago</i>) usa-se o <b>simple past</b>: <i>I <b>visited</b> Paris in 2015.</i> Sem tempo definido, ou com período que ainda não terminou (<i>today, this week</i>), usa-se o <b>present perfect</b>: <i>I <b>have visited</b> Paris twice.</i></p>
+<p>Com tempo passado definido (<i>yesterday, last year, in 2015, ago</i>) usa-se o <b>simple past</b>: <i>I <b>visited</b> Paris in 2015.</i> Sem tempo definido, ou com período que ainda não terminou (<i>today, this week</i>), costuma-se usar o <b>present perfect</b>: <i>I <b>have visited</b> Paris twice.</i></p>
 <p class="dica">Viu "for/since", "ever/never", "already/yet", "just"? Pense em present perfect. Viu uma data ou "ago"? Simple past.</p>`,
   ex: [
     ['Complete com for ou since: "He has worked here ___ 2018" e "___ eight years".', '<p><b>since</b> 2018 (ponto de início) e <b>for</b> eight years (duração).</p>'],
@@ -126,13 +128,15 @@ EEAR.add({
   ],
   q: [
     ['"She ___ in Brazil since 2015."', ['lives', 'lived', 'has lived', 'is living'], 2, '"Since 2015" indica ação que começou no passado e continua: present perfect.'],
-    ['"Have you ___ been to the Amazon?"', ['ever', 'yet', 'already', 'since'], 0, '"Ever" (alguma vez) é usado em perguntas de experiência.'],
+    ['"Have you ___ been to the Amazon?"', ['ever', 'ago', 'for', 'until'], 0, '"Ever" (alguma vez) é usado em perguntas de experiência.'],
     ['"I ___ my homework yesterday."', ['have finished', 'finished', 'have finish', 'had finish'], 1, '"Yesterday" é tempo definido: simple past.'],
-    ['"The plane has ___ landed. The passengers are getting off now."', ['yet', 'just', 'ever', 'since'], 1, '"Just" = acabou de.'],
+    ['"The plane has ___ landed. The passengers are getting off now."', ['yet', 'just', 'ever', 'for'], 1, '"Just" = acabou de.'],
     ['"I haven\'t received the results ___."', ['already', 'yet', 'just', 'ever'], 1, 'Em negativas, no fim da frase, "yet" = ainda.'],
     ['"They have been married ___ ten years."', ['since', 'for', 'ago', 'during'], 1, 'Duração de tempo: for.'],
     ['Choose the correct sentence.', ['I have seen him two days ago.', 'I saw him two days ago.', 'I have saw him two days ago.', 'I had see him two days ago.'], 1, '"Ago" exige simple past.'],
-    ['The past participle of "go", "be" and "take" is', ['went, was, took', 'gone, been, taken', 'goed, been, took', 'gone, being, taken'], 1, 'Go – went – gone; be – was/were – been; take – took – taken.']
+    ['The past participle of "go", "be" and "take" is', ['went, was, took', 'gone, been, taken', 'goed, been, took', 'gone, being, taken'], 1, 'Go – went – gone; be – was/were – been; take – took – taken.'],
+    ['"How long ___ him?" "Since we were children."', ['do you know', 'did you know', 'are you knowing', 'have you known'], 3, 'A resposta com "since" indica uma situação que começou no passado e continua: present perfect (have you known).'],
+    ['<div class="txt">Sergeant Lima has worked at this base since 2019. Before that, she worked in Manaus for three years.</div>According to the text, Sergeant Lima', ['still works at this base.', 'still works in Manaus.', 'moved to Manaus in 2019.', 'has worked at this base for only three years.'], 0, '"Has worked ... since 2019" indica que ela continua na base. "Worked in Manaus" (simple past) é uma etapa encerrada, e os três anos se referem a Manaus.']
   ],
   fc: [
     ['Present perfect: estrutura', 'Have/has + past participle.'],
@@ -172,14 +176,15 @@ EEAR.add({
     ['Corrija: "I will call you when I will get there."', '<p>"I will call you when I <b>get</b> there." Depois de "when" usa-se o presente.</p>']
   ],
   q: [
-    ['"Look at that black sky! It ___ rain."', ['will', 'is going to', 'rains', 'was going to'], 1, 'Previsão com evidência no presente (céu escuro): going to.'],
+    ['"Look at that black sky! It ___ rain." (prediction based on present evidence)', ['will', 'is going to', 'rains', 'was going to'], 1, 'Previsão com evidência no presente (céu escuro): going to.'],
     ['"Someone is at the door." "OK, I ___ open it."', ['am going to', "'ll", 'open', 'have opened'], 1, 'Decisão tomada no momento da fala: will.'],
-    ['"I ___ study engineering next year. I have already enrolled."', ['will', 'am going to', 'study', 'studied'], 1, 'Plano já decidido: going to.'],
+    ['"I ___ study engineering next year. I have already enrolled."', ['will to', 'am going to', 'study', 'studied'], 1, 'Plano já decidido: going to.'],
     ['"I\'ll call you as soon as I ___ at the hotel."', ['will arrive', 'arrive', 'arrived', 'am going to arrive'], 1, 'Depois de "as soon as" com sentido de futuro usa-se o presente.'],
-    ['"The flight to Recife ___ at 6:45 every morning."', ['leaves', 'will leaving', 'is going leave', 'left'], 0, 'Horários fixos: simple present.'],
+    ['"The flight to Recife ___ at 6:45 every morning."', ['leaves', 'will leaving', 'is going leave', 'leaving'], 0, 'Horários fixos: simple present.'],
     ['The negative form of "will" is', ["willn't", "won't", "don't will", "not will"], 1, 'Will not = won\'t.'],
-    ['"I promise I ___ tell anyone."', ['won\'t', 'am not going', 'don\'t', 'didn\'t'], 0, 'Promessas usam will: I won\'t tell anyone.'],
-    ['"I ___ the captain at 3 p.m. tomorrow. It is already in my calendar."', ['meets', 'am meeting', 'met', 'have met'], 1, 'Compromisso já marcado para o futuro: present continuous.']
+    ['"I promise I ___ tell anyone."', ['won\'t', 'am not going', 'am not', 'haven\'t'], 0, 'Promessas usam will: I won\'t tell anyone.'],
+    ['"I ___ the captain at 3 p.m. tomorrow. It is already in my calendar."', ['meets', 'am meeting', 'met', 'have met'], 1, 'Compromisso já marcado para o futuro: present continuous.'],
+    ['In "This bag is too heavy for you. I\'ll carry it.", the form "\'ll" expresses', ['a fixed schedule.', 'an arrangement made days ago.', 'a present habit.', 'an offer made at the moment of speaking.'], 3, 'Quem fala percebe a dificuldade e se oferece para ajudar naquele momento: oferta com will.']
   ],
   fc: [
     ['will: usos', 'Previsões de opinião, decisões na hora, promessas e ofertas.'],
@@ -193,7 +198,7 @@ EEAR.add({
 EEAR.add({
   id: 'ING09', m: 'ing', n: 9, t: 'Modal verbs', peso: 3, h: 2.5,
   teoria: `
-<p>Modais vêm seguidos do verbo na forma base (sem "to"), não recebem -s na 3ª pessoa e fazem negativa e pergunta sozinhos: <i>She <b>can</b> fly. She <b>can't</b> fly. <b>Can</b> she fly?</i></p>
+<p>Modais vêm seguidos do verbo na forma base (sem "to"; a exceção é <b>ought to</b>), não recebem -s na 3ª pessoa e fazem negativa e pergunta sozinhos: <i>She <b>can</b> fly. She <b>can't</b> fly. <b>Can</b> she fly?</i></p>
 <div class="tbl"><table><thead><tr><th>Modal</th><th>Uso</th><th>Exemplo</th></tr></thead><tbody>
 <tr><td>can</td><td>habilidade, permissão informal, possibilidade</td><td>I can swim. Can I go?</td></tr>
 <tr><td>could</td><td>habilidade no passado, pedido educado, possibilidade</td><td>I could run fast as a child. Could you help me?</td></tr>
@@ -212,7 +217,7 @@ EEAR.add({
 <li><b>be able to</b>: habilidade em qualquer tempo: <i>I <b>will be able to</b> fly next year.</i></li>
 <li><b>need to / needn't</b>: necessidade / não há necessidade.</li>
 </ul>
-<p class="dica">A pegadinha favorita: "You mustn't" (proibido) x "You don't have to" (não precisa). E nada de "to" depois do modal: "can to swim" está errado.</p>`,
+<p class="dica">A pegadinha favorita: "You mustn't" (proibido) x "You don't have to" (não precisa). E, fora <i>ought to</i>, nada de "to" depois do modal: "can to swim" está errado.</p>`,
   ex: [
     ['Qual a diferença: "You mustn\'t wear a uniform" x "You don\'t have to wear a uniform"?', '<p>"Mustn\'t" = é <b>proibido</b> usar uniforme. "Don\'t have to" = <b>não é obrigatório</b> (pode usar se quiser).</p>'],
     ['"His lights are off. He ___ be sleeping." Qual modal?', '<p>Dedução forte: "He <b>must</b> be sleeping."</p>'],
@@ -225,12 +230,13 @@ EEAR.add({
     ['"___ I use your phone, please?" (formal request)', ['Must', 'May', 'Should', 'Will'], 1, 'Pedido de permissão formal: May I…?'],
     ['"When I was five, I ___ read."', ['can', 'could', 'may', 'must'], 1, 'Habilidade no passado: could.'],
     ['"The lights are on. Someone ___ be at home."', ['must', 'mustn\'t', 'shouldn\'t', 'needn\'t'], 0, 'Dedução forte a partir de evidência: must.'],
-    ['"Next year I ___ drive, because I will be 18."', ['can', 'will be able to', 'could', 'am able'], 1, 'Habilidade no futuro: will be able to.'],
-    ['"He ___ come to the party. I\'m not sure." (weak possibility)', ['must', 'might', 'has to', 'should'], 1, 'Possibilidade incerta: might.']
+    ['"Next year I ___ drive, because I will be 18."', ['can to', 'will be able to', 'was able to', 'am able'], 1, 'Capacidade ou possibilidade no futuro: will be able to. "Can" não leva "to", e "able" exige "to" antes do verbo.'],
+    ['"He ___ come to the party. I\'m not sure." (weak possibility)', ['must', 'might', 'has to', 'should'], 1, 'Possibilidade incerta: might.'],
+    ['Which sentence has the same meaning as "It is not necessary to bring your laptop"?', ['You mustn\'t bring your laptop.', 'You can\'t bring your laptop.', 'You needn\'t bring your laptop.', 'You shouldn\'t bring your laptop.'], 2, '"Needn\'t" = não há necessidade, como "don\'t have to". "Mustn\'t" e "can\'t" expressam proibição; "shouldn\'t", conselho para não fazer.']
   ],
   fc: [
     ['mustn\'t x don\'t have to', 'Mustn\'t: proibido. Don\'t have to: não é obrigatório.'],
-    ['Regras dos modais', 'Verbo base sem "to", sem -s na 3ª pessoa, negativa e pergunta sem auxiliar.'],
+    ['Regras dos modais', 'Verbo base sem "to" (exceto ought to), sem -s na 3ª pessoa, negativa e pergunta sem auxiliar.'],
     ['must (dedução)', 'Dedução forte: He must be tired.'],
     ['could', 'Habilidade no passado ou pedido educado.'],
     ['may x might', 'May: permissão formal ou possibilidade. Might: possibilidade remota.'],
