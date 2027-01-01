@@ -209,8 +209,8 @@ EEAR.add({
 <li><b>3ª lei (ação e reação)</b>: forças de mesma intensidade, mesma direção e sentidos opostos, aplicadas em <b>corpos diferentes</b> (por isso não se anulam).</li>
 </ul>
 <h3>Forças comuns</h3>
-<div class="f">Peso: P = m·g  (vertical, para baixo)<br>Normal (N): perpendicular à superfície de apoio<br>Atrito: f<sub>at</sub> = μ·N  (contrário à tendência de deslizar)<br>Elástica (Hooke): F = k·x<br>Tração (T): ao longo do fio</div>
-<p>Atrito estático máximo (μ<sub>e</sub>·N) é a força mínima para tirar o corpo do repouso; depois atua o cinético (μ<sub>c</sub>·N), geralmente menor.</p>
+<div class="f">Peso: P = m·g  (vertical, para baixo)<br>Normal (N): perpendicular à superfície de apoio<br>Atrito cinético (corpo deslizando): f<sub>c</sub> = μ<sub>c</sub>·N<br>Atrito estático (sem deslizar): f<sub>e</sub> ≤ μ<sub>e</sub>·N  (contrário à tendência de deslizar)<br>Elástica (Hooke): F = k·x<br>Tração (T): ao longo do fio</div>
+<p>Com o corpo parado, o atrito estático só equilibra a força que tenta movê-lo; ele chega no máximo a μ<sub>e</sub>·N. Passando desse limite, o corpo desliza e atua o cinético (μ<sub>c</sub>·N), geralmente menor.</p>
 <h3>Plano inclinado (ângulo θ)</h3>
 <div class="f">P<sub>x</sub> = P·sen θ  (ao longo do plano)     P<sub>y</sub> = P·cos θ = N<br>Sem atrito: a = g·sen θ</div>
 <h3>Sistemas de blocos</h3>
@@ -219,7 +219,7 @@ EEAR.add({
 <div class="f">Acelerando para cima (ou freando na descida): N = m(g + a)<br>Acelerando para baixo (ou freando na subida): N = m(g − a)<br>Velocidade constante: N = m·g</div>
 <h3>Resultante centrípeta</h3>
 <div class="f">F<sub>cp</sub> = m·v²/R</div>
-<p>Não é uma força nova: é a resultante (atrito numa curva plana, tração num pêndulo, gravidade num satélite).</p>
+<p>Não é uma força nova: é a resultante na direção do centro (atrito numa curva plana, gravidade num satélite; num pêndulo, no ponto mais baixo, é tração menos peso: T − P).</p>
 <p class="dica">Desenhe todas as forças sobre o corpo isolado antes de escrever F = m·a. Peso e normal não formam par de ação e reação.</p>`,
   ex: [
     ['Um bloco de 5 kg é puxado por 30 N num piso com μ = 0,2. Qual a aceleração?', '<p>N = 50 N; f<sub>at</sub> = 10 N. a = (30 − 10)/5 = <b>4 m/s²</b>.</p>'],

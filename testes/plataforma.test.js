@@ -76,12 +76,13 @@ async function testarNavegador(E) {
 
   console.log('\n== quiz com a quantidade real de questões');
   {
-    const ing10 = E.modulos.find(m => m.id === 'ING10'), n = ing10.q.length;
+    /* Uma aula de Inglês com menos de 10 questões: o texto do plano tem de usar a quantidade real. */
+    const aula = E.modulos.find(m => m.m === 'ing' && (!m.modalidades || m.modalidades.includes('normal')) && m.q.length < 10), id = aula.id, n = aula.q.length;
     let k = 0; while (k / n < 0.8) k++;
-    const { ctx, p, erros } = await abrir(base({ horas: 10, excl: todos.filter(i => i !== 'ING10'), modalidade: 'normal' }));
+    const { ctx, p, erros } = await abrir(base({ horas: 10, excl: todos.filter(i => i !== id), modalidade: 'normal' }));
     const t = await p.locator('main').innerText();
-    ok(t.includes(`Quiz ING10: meta de ${k} acertos em ${n}`) && t.includes(`ING10 · ${n} questões`), `plano mostra "meta de ${k} acertos em ${n}" para a aula com ${n} questões`);
-    ok(!/ING10[^\n]*10 questões|meta de 8 acertos em 10/.test(t), 'e não promete 10 questões');
+    ok(t.includes(`Quiz ${id}: meta de ${k} acertos em ${n}`) && t.includes(`${id} · ${n} questões`), `plano mostra "meta de ${k} acertos em ${n}" para a aula com ${n} questões`);
+    ok(!new RegExp(`${id}[^\\n]*\\b10 questões|meta de 8 acertos em 10`).test(t), 'e não promete 10 questões');
     ok(!erros.length, 'sem erro de JavaScript');
     await ctx.close();
   }

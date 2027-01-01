@@ -163,8 +163,8 @@ EEAR.add({
 <h3>Classificação</h3>
 <div class="tbl"><table><tbody>
 <tr><td><b>SPD</b> (possível e determinado)</td><td>uma única solução; det dos coeficientes ≠ 0</td></tr>
-<tr><td><b>SPI</b> (possível e indeterminado)</td><td>infinitas soluções; equações proporcionais (retas coincidentes)</td></tr>
-<tr><td><b>SI</b> (impossível)</td><td>nenhuma solução; coeficientes proporcionais, termos independentes não (retas paralelas)</td></tr>
+<tr><td><b>SPI</b> (possível e indeterminado)</td><td>infinitas soluções; no 2 × 2, equações proporcionais (retas coincidentes)</td></tr>
+<tr><td><b>SI</b> (impossível)</td><td>nenhuma solução; no 2 × 2, coeficientes proporcionais, termos independentes não (retas paralelas distintas)</td></tr>
 </tbody></table></div>
 <p>Exemplos: {x + y = 2; 2x + 2y = 4} é SPI. {x + y = 2; x + y = 5} é SI.</p>
 <h3>Regra de Cramer</h3>
@@ -173,7 +173,7 @@ EEAR.add({
 <p>Elimine incógnitas por combinação de linhas até chegar à forma triangular e resolva de baixo para cima.</p>
 <h3>Discussão com parâmetro</h3>
 <p>Se D ≠ 0, o sistema é SPD. Se D = 0, ele é SPI ou SI (verifique as equações).</p>
-<p><b>Sistema homogêneo</b> (termos independentes nulos) é sempre possível: tem pelo menos a solução trivial (0, 0, 0).</p>
+<p><b>Sistema homogêneo</b> (termos independentes nulos) é sempre possível: tem pelo menos a solução trivial (todas as incógnitas iguais a zero).</p>
 <p class="dica">Em problemas com texto, defina as incógnitas com clareza ("s = preço do suco") antes de montar as equações.</p>`,
   ex: [
     ['Resolva {2x + y = 7; x − y = 2}.', '<p>Somando: 3x = 9 → x = 3; y = 7 − 6 = 1. Solução (3, 1).</p>'],
@@ -185,7 +185,7 @@ EEAR.add({
     ['A solução do sistema {2x + 3y = 12; x − y = 1} é', ['(3, 2)', '(2, 3)', '(1, 3)', '(3, 1)'], 0, 'x = y + 1 → 2y + 2 + 3y = 12 → y = 2, x = 3.'],
     ['O sistema {x + y = 2; 2x + 2y = 4} é', ['SPD', 'SPI', 'SI', 'homogêneo'], 1, 'A segunda equação é o dobro da primeira: infinitas soluções.'],
     ['O sistema {x + y = 2; x + y = 5} é', ['SPD', 'SPI', 'SI', 'trivial'], 2, 'Mesmo lado esquerdo com resultados diferentes: impossível.'],
-    ['O sistema {kx + 2y = 1; 3x + y = 2} tem solução única para', ['k = 6', 'k ≠ 6', 'k = 2', 'k ≠ 2'], 1, 'D = k·1 − 2·3 = k − 6 ≠ 0 → k ≠ 6.'],
+    ['O sistema {kx + 2y = 1; 3x + y = 2} tem solução única se, e somente se,', ['k = 6', 'k ≠ 6', 'k = 2', 'k ≠ 2'], 1, 'D = k·1 − 2·3 = k − 6 ≠ 0 → k ≠ 6.'],
     ['No sistema {x + y + z = 6; y + z = 5; z = 3}, o valor de x é', ['1', '2', '3', '6'], 0, 'z = 3, y = 2, x = 1.'],
     ['Dois sucos e um sanduíche custam R$ 16,00; um suco e dois sanduíches custam R$ 20,00. O sanduíche custa', ['R$ 4,00', 'R$ 6,00', 'R$ 8,00', 'R$ 10,00'], 2, '2s + w = 16 e s + 2w = 20 → s = 4 e w = 8.'],
     ['Um sistema linear homogêneo é sempre', ['impossível.', 'possível.', 'indeterminado.', 'determinado.'], 1, 'Admite ao menos a solução trivial (todas as incógnitas iguais a zero).'],

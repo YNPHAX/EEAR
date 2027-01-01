@@ -50,7 +50,7 @@ EEAR.add({
 <div class="f">Relação de Euler (poliedros convexos): V − A + F = 2</div>
 <p>Contagem de arestas: some os lados de todas as faces e divida por 2 (cada aresta pertence a duas faces).</p>
 <h3>Prismas e cubo</h3>
-<div class="f">Prisma: V = A<sub>base</sub> · h     A<sub>total</sub> = 2·A<sub>base</sub> + A<sub>lateral</sub><br>Paralelepípedo: V = a·b·c     diagonal d = √(a² + b² + c²)<br>Cubo: V = a³     A<sub>total</sub> = 6a²     diagonal d = a√3</div>
+<div class="f">Prisma: V = A<sub>base</sub> · h     A<sub>total</sub> = 2·A<sub>base</sub> + A<sub>lateral</sub><br>Paralelepípedo retângulo: V = a·b·c     diagonal d = √(a² + b² + c²)<br>Cubo: V = a³     A<sub>total</sub> = 6a²     diagonal d = a√3</div>
 <h3>Pirâmide</h3>
 <div class="f">V = (A<sub>base</sub> · h)/3</div>
 <h3>Cilindro</h3>
@@ -74,7 +74,7 @@ EEAR.add({
     ['O volume de um cilindro de raio 2 cm e altura 5 cm é', ['10π cm³', '20π cm³', '40π cm³', '20 cm³'], 1, 'πr²h = π·4·5 = 20π.'],
     ['O volume de um cone de raio 3 cm e altura 4 cm é', ['12π cm³', '36π cm³', '15π cm³', '9π cm³'], 0, 'π·9·4/3 = 12π.'],
     ['O volume de uma esfera de raio 3 cm é', ['12π cm³', '27π cm³', '36π cm³', '108π cm³'], 2, '(4/3)π·27 = 36π.'],
-    ['A diagonal de um paralelepípedo de dimensões 2, 3 e 6 é', ['7', '11', '√11', '49'], 0, '√(4 + 9 + 36) = √49 = 7.'],
+    ['A diagonal de um paralelepípedo retângulo de dimensões 2, 3 e 6 é', ['7', '11', '√11', '49'], 0, '√(4 + 9 + 36) = √49 = 7.'],
     ['O volume de uma pirâmide de base quadrada de lado 6 e altura 4 é', ['48', '144', '72', '24'], 0, '(36·4)/3 = 48.'],
     ['A área da superfície de uma esfera de raio 5 é', ['25π', '100π', '500π/3', '50π'], 1, '4πr² = 100π.'],
     ['Dois sólidos semelhantes têm razão de semelhança 2. A razão entre seus volumes é', ['2', '4', '6', '8'], 3, 'Volumes na razão k³ = 8.'],
@@ -84,7 +84,7 @@ EEAR.add({
     ['Relação de Euler', 'V − A + F = 2'],
     ['Volume do prisma e do cilindro', 'A_base · h (cilindro: πr²h)'],
     ['Volume da pirâmide e do cone', '(A_base · h)/3'],
-    ['Diagonal do cubo e do paralelepípedo', 'a√3 e √(a² + b² + c²)'],
+    ['Diagonal do cubo e do paralelepípedo retângulo', 'a√3 e √(a² + b² + c²)'],
     ['Esfera: volume e área', '(4/3)πr³ e 4πr²'],
     ['Geratriz do cone', 'g² = r² + h²'],
     ['A maquete de um tanque, na escala 1 : 10, tem volume de 2 L. Qual é o volume do tanque real?', 'Razão linear 10 → razão de volumes 10³ = 1000. 2 L · 1000 = 2000 L (2 m³).', 2],

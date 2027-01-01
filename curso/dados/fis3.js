@@ -128,7 +128,7 @@ EEAR.add({
 <h3>2ª lei e máquinas térmicas</h3>
 <div class="f">Rendimento: η = τ/Q₁ = 1 − Q₂/Q₁   (Q₁ recebido da fonte quente, Q₂ rejeitado à fria)<br>Carnot (máximo possível): η = 1 − T₂/T₁  (kelvin)</div>
 <p>Nenhuma máquina térmica transforma todo o calor em trabalho (η &lt; 100%). O calor flui espontaneamente do corpo mais quente para o mais frio.</p>
-<p class="dica">Esqueceu de converter para kelvin? A conta de gás e de Carnot sai errada. Some 273 sempre.</p>`,
+<p class="dica">Esqueceu de converter para kelvin? A conta de gás e de Carnot sai errada. Se a temperatura vier em °C, some 273; se já vier em K, use direto.</p>`,
   ex: [
     ['Um gás a 27 °C e 2 atm é aquecido a volume constante até 177 °C. Qual a nova pressão?', '<p>T₁ = 300 K, T₂ = 450 K. p₂ = 2 · 450/300 = <b>3 atm</b>.</p>'],
     ['Um gás recebe 800 J de calor e realiza 300 J de trabalho. Qual a variação da energia interna?', '<p>ΔU = Q − τ = <b>500 J</b> (o gás aquece).</p>'],
@@ -201,7 +201,7 @@ EEAR.add({
     ['O som não se propaga no vácuo porque é uma onda', ['eletromagnética.', 'mecânica.', 'transversal.', 'de alta frequência.'], 1, 'Ondas mecânicas precisam de um meio material.'],
     ['A qualidade do som que permite diferenciar um som agudo de um grave é', ['a intensidade.', 'o timbre.', 'a altura, ligada à frequência.', 'a amplitude.'], 2, 'Altura: agudo (alta frequência) e grave (baixa frequência).'],
     ['Quando uma onda passa de um meio para outro (refração), permanece constante', ['a velocidade.', 'o comprimento de onda.', 'a frequência.', 'a direção.'], 2, 'A frequência é determinada pela fonte e não muda na refração.'],
-    ['Um pêndulo simples de 2,5 m oscila num local com g = 10 m/s². Seu período é', ['π s', '2π s', 'π/2 s', '0,5π s'], 0, 'T = 2π√(2,5/10) = 2π·0,5 = π s.'],
+    ['Um pêndulo simples de 2,5 m oscila num local com g = 10 m/s². Seu período é', ['π s', '2π s', 'π/2 s', '4π s'], 0, 'T = 2π√(2,5/10) = 2π·0,5 = π s.'],
     ['Um sistema massa-mola tem m = 1 kg e k = 100 N/m. Seu período é', ['0,1π s', '0,2π s', '2π s', '20π s'], 1, 'T = 2π√(1/100) = 2π·0,1 = 0,2π s.'],
     ['Quando uma ambulância se aproxima de um observador parado, a sirene é ouvida', ['mais grave, por causa do efeito Doppler.', 'mais aguda, por causa do efeito Doppler.', 'com a mesma frequência emitida.', 'mais fraca e mais grave.'], 1, 'Na aproximação, a frequência percebida aumenta: som mais agudo.'],
     ['Uma onda sonora no ar não pode sofrer', ['reflexão.', 'difração.', 'polarização.', 'interferência.'], 2, 'Polarização só ocorre com ondas transversais; o som no ar é longitudinal.'],

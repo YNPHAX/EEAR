@@ -55,7 +55,7 @@ EEAR.add({
 </ul>
 <h3>Medidas de dispersão</h3>
 <div class="f">Amplitude = maior valor − menor valor<br>Variância: σ² = Σ(x<sub>i</sub> − x̄)² / n<br>Desvio padrão: σ = √(variância)</div>
-<p>Somar uma constante a todos os valores muda a média (soma a constante), mas <b>não</b> muda a variância nem o desvio padrão. Multiplicar todos por k multiplica a média e o desvio por k, e a variância por k².</p>
+<p>Somar uma constante a todos os valores muda a média (soma a constante), mas <b>não</b> muda a variância nem o desvio padrão. Multiplicar todos por k multiplica a média por k, o desvio padrão por |k| e a variância por k².</p>
 <h3>Frequências e gráficos</h3>
 <ul>
 <li>Frequência absoluta: quantas vezes o valor aparece. Relativa: absoluta ÷ total (em %). Acumulada: soma até a classe.</li>
@@ -86,7 +86,7 @@ EEAR.add({
     ['Qual é a moda de 3, 5, 5, 8, 8, 9? E de 2, 4, 6?', '5 e 8 (bimodal: os dois aparecem duas vezes). Em 2, 4, 6 não há moda, porque todos aparecem uma vez.', 2],
     ['Calcule a variância populacional de 2, 5 e 8.', 'Média 5; desvios −3, 0 e 3; quadrados 9, 0 e 9. Variância = 18/3 = 6.', 2],
     ['A variância das alturas de um grupo é 16 cm². Qual é o desvio padrão, e em que unidade?', 'σ = √16 = 4 cm. O desvio padrão volta à unidade dos dados; a variância fica em unidade ao quadrado.', 2],
-    ['As notas 4,5 e 7,5 têm média 6 e desvio padrão populacional 1,5. Como ficam média e desvio se o professor:<br>a) somar 1 ponto a cada nota;<br>b) dobrar as notas?', 'a) 5,5 e 8,5: média 7 e desvio 1,5 (somar uma constante não muda a dispersão).<br>b) 9 e 15: média 12 e desvio 3 (multiplicar por k multiplica média e desvio por k).', 2],
+    ['As notas 4,5 e 7,5 têm média 6 e desvio padrão populacional 1,5. Como ficam média e desvio se o professor:<br>a) somar 1 ponto a cada nota;<br>b) dobrar as notas?', 'a) 5,5 e 8,5: média 7 e desvio 1,5 (somar uma constante não muda a dispersão).<br>b) 9 e 15: média 12 e desvio 3 (multiplicar por k multiplica a média por k e o desvio por |k|).', 2],
     ['Num gráfico de setores, 45 de 120 entrevistados escolheram a opção A. Qual é o ângulo do setor A?', '45/120 = 0,375; 0,375 · 360° = 135°.', 2]
   ]
 });

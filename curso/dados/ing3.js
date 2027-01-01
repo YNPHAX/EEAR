@@ -11,7 +11,7 @@ EEAR.add({
 <ul>
 <li>Na second conditional, com <i>to be</i>, usa-se <b>were</b> para todas as pessoas: <i>If I <b>were</b> you, I would study more.</i></li>
 <li>A oração com <b>if</b> pode vir depois: <i>I would travel if I had money</i> (sem vírgula).</li>
-<li>Nunca use <b>will</b> ou <b>would</b> na oração do <i>if</i>.</li>
+<li>Nesses três tipos, não use <b>will</b> nem <b>would</b> na oração do <i>if</i> para indicar tempo futuro ou hipótese. (Pedidos corteses, como <i>if you would follow me</i>, são outro uso.)</li>
 <li><b>Unless</b> = if not: <i><b>Unless</b> you hurry, you will miss the bus</i> (= If you don't hurry).</li>
 </ul>
 <p class="dica">Ache primeiro o tempo do verbo na oração com <i>if</i>: presente costuma indicar zero ou first conditional; passado costuma indicar second conditional.</p>`,
@@ -26,6 +26,11 @@ EEAR.add({
     ['"If you heat water to 100°C, it ___."', ['boils', 'will boiled', 'would boil', 'boiled'], 0, 'Verdade científica: zero conditional (present + present).'],
     ['"___ you study, you won\'t pass the exam."', ['If', 'Unless', 'When', 'Because'], 1, 'Unless = if not: se você não estudar, não vai passar.'],
     ['"What would you do if you ___ the lottery?"', ['win', 'won', 'will win', 'would win'], 1, 'Second conditional: if + past (won).'],
+    ['"If the engine ___ too hot, the red light turns on. It always works this way."', ['will get', 'gets', 'would get', 'getting'], 1, 'Fato que sempre se repete: zero conditional (if + present, present).'],
+    ['"If she ___ English, she would apply for the job abroad."', ['speaks', 'will speak', 'has spoken', 'spoke'], 3, '"Would apply" indica second conditional: if + past (spoke).'],
+    ['Choose the sentence equivalent to "Unless you have your ID, you can\'t enter the base."', ['If you don\'t have your ID, you can\'t enter the base.', 'If you have your ID, you can\'t enter the base.', 'You can enter the base because you don\'t have your ID.', 'You can\'t enter the base even if you have your ID.'], 0, 'Unless = if not: sem o documento, não se pode entrar.'],
+    ['The sentence "If I had a map, I would show you the way" means that the speaker', ['has a map now.', 'had a map yesterday.', 'doesn\'t have a map now.', 'will get a map soon.'], 2, 'A second conditional apresenta uma hipótese contrária à situação presente: a pessoa não tem o mapa. O "had" não indica tempo passado.'],
+    ['Choose the correct sentence.', ['If they will arrive early, we will start the meeting.', 'If they arriving early, we will start the meeting.', 'If they arrive early, we would started the meeting.', 'If they arrive early, we will start the meeting.'], 3, 'First conditional: if + simple present (arrive), will + verbo base (will start).']
   ],
   fc: [
     ['Corrija, se necessário: "If the weather will improve, we will take off at noon."', 'If the weather <b>improves</b>, we will take off at noon. Na first conditional, a oração com if fica no presente; will vai na outra oração.', 2],
@@ -108,7 +113,7 @@ EEAR.add({
 <tr><td colspan="2"><b>a lot of / lots of / some / any / enough / no</b>: servem para os dois</td></tr>
 </tbody></table></div>
 <p><b>How many</b> + contável; <b>how much</b> + incontável ou preço. <b>Too</b> + adjetivo = demais (<i>too hot</i>); adjetivo + <b>enough</b> = suficiente (<i>old enough</i>); <b>enough</b> + substantivo (<i>enough time</i>).</p>
-<p class="dica">"Despite" e "in spite of" nunca vêm seguidos de sujeito + verbo. Se depois vier uma oração, a resposta é "although".</p>`,
+<p class="dica">"Despite" e "in spite of" não vêm seguidos diretamente de sujeito + verbo (nesse caso, usa-se "the fact that": <i>despite the fact that it was raining</i>). Se a ideia for de contraste e depois vier uma oração, use "although".</p>`,
   ex: [
     ['Complete: "The meeting is ___ Monday ___ 9 a.m. ___ March."', '<p><b>on</b> Monday, <b>at</b> 9 a.m., <b>in</b> March.</p>'],
     ['Reescreva com despite: "Although he was sick, he went to work."', '<p>"<b>Despite</b> being sick, he went to work." (ou "Despite his illness…")</p>'],
@@ -122,9 +127,9 @@ EEAR.add({
     ['"The game was cancelled ___ the rain."', ['because', 'because of', 'although', 'so'], 1, 'Antes de substantivo: because of.'],
     ['"How ___ water do you drink a day?"', ['many', 'much', 'few', 'a few'], 1, '"Water" é incontável: how much.'],
     ['"I have ___ friends here, so I never feel lonely."', ['few', 'a few', 'little', 'a little'], 1, '"A few" = alguns (sentido positivo, com contáveis).'],
-    ['"She is not ___ to drive. She is only 15."', ['enough old', 'old enough', 'too old', 'too much old'], 1, 'Adjetivo + enough: old enough.'],
+    ['"She is only 15, so she can\'t drive yet. She is not ___ to drive."', ['enough old', 'old enough', 'too old', 'too much old'], 1, 'Adjetivo + enough: old enough.'],
     ['"He studied hard; ___, he passed the exam."', ['however', 'therefore', 'although', 'despite'], 1, 'Consequência: therefore (portanto).'],
-    ['"The passengers are ___ the plane."', ['in', 'on', 'at', 'by'], 1, 'Para avião, ônibus e trem usa-se "on".']
+    ['"The passengers are already ___ board the plane."', ['in', 'on', 'at', 'by'], 1, '"On board" = a bordo. Com transporte coletivo, o uso mais comum também é "on": on the plane, on the bus, on the train.']
   ],
   fc: [
     ['at / on / in (tempo)', 'At: horas. On: dias e datas. In: meses, anos, estações.'],
@@ -197,9 +202,9 @@ EEAR.add({
     ['"Don\'t give ___! You can pass the exam."', ['up', 'off', 'on', 'out'], 0, '"Give up" = desistir.'],
     ['The opposite of "careful" is', ['uncareful', 'careless', 'discareful', 'carefulness'], 1, 'O sufixo -less indica ausência: careless (descuidado).'],
     ['"I remember ___ the door, but now it\'s open!" (I have a memory of the action)', ['to lock', 'locking', 'lock', 'locked'], 1, '"Remember + -ing" = lembrar de ter feito.'],
-    ['"We have run ___ of fuel." means that', ['we have a lot of fuel.', 'we have no more fuel.', 'we are buying fuel.', 'the fuel is expensive.'], 1, '"Run out of" = ficar sem.'],
+    ['"We have run out of fuel." means that', ['we have a lot of fuel.', 'we have no more fuel.', 'we are buying fuel.', 'the fuel is expensive.'], 1, '"Run out of" = ficar sem.'],
     ['Choose the correct imperative form.', ['You to check your answers.', 'Check your answers.', 'Checking your answers.', 'Checked your answers.'], 1, 'O imperativo afirmativo usa o verbo na forma base.'],
-    ['"It is essential that every candidate ___ on time."', ['is', 'be', 'was', 'being'], 1, 'No subjuntivo formal, após expressões de necessidade/recomendação, usa-se a forma base: be.']
+    ['Complete with the formal subjunctive: "It is essential that every candidate ___ on time."', ['is', 'be', 'was', 'being'], 1, 'No subjuntivo formal, após expressões de necessidade/recomendação, usa-se a forma base: be.']
   ],
   fc: [
     ['Corrija, se necessário: "She enjoys to fly", "He avoided to answer" e "They finished checking the list."', 'She enjoys flying; he avoided answering. A terceira está correta. Enjoy, avoid e finish são seguidos de -ing.', 2],
@@ -232,16 +237,16 @@ EEAR.add({
 <p><b>will be + -ing</b>: ação em andamento em determinado momento futuro: <i>This time tomorrow, we <b>will be flying</b>.</i></p>
 <p class="dica">Monte a linha do tempo. Se uma ação já tinha terminado antes de outra no passado, use past perfect. Se o marco é futuro e algo estará concluído antes dele, use future perfect.</p>`,
   ex: [
-    ['Complete: "When I reached the gate, the aircraft ___ already ___."', '<p><b>had already departed</b>: a partida ocorreu antes de eu chegar ao portão.</p>'],
-    ['Complete: "By 2030, she ___ the required flight hours."', '<p><b>will have completed</b>: ação concluída antes de um marco futuro.</p>'],
-    ['"He was tired because he ___ all morning."', '<p><b>had been working</b>: duração anterior a outro ponto no passado.</p>'],
+    ['Complete: "When I reached the gate, the aircraft ___ already ___ (depart)."', '<p><b>had already departed</b>: a partida ocorreu antes de eu chegar ao portão.</p>'],
+    ['Complete: "By 2030, she ___ (complete) the required flight hours."', '<p><b>will have completed</b>: ação concluída antes de um marco futuro.</p>'],
+    ['Complete: "He was tired because he ___ (work) all morning."', '<p><b>had been working</b>: duração anterior a outro ponto no passado.</p>'],
     ['Compare: "I have lived here for five years." x "I had lived there for five years when I moved."', '<p><b>Present perfect</b>: eu ainda moro aqui (ligado ao presente). <b>Past perfect</b>: os cinco anos terminaram antes de outra ação passada (a mudança).</p>']
   ],
   q: [
     ['"When the controller called, the pilot ___ the message."', ['already received', 'had already received', 'has already received', 'will receive'], 1, 'A recepção aconteceu antes de outra ação passada: past perfect.'],
     ['"She ___ for the EEAR for three hours, so she needs a break."', ['has been studying', 'had study', 'will have studied', 'studies'], 0, 'Duração ligada ao presente: present perfect continuous.'],
     ['"By next Friday, we ___ the report."', ['finish', 'finished', 'will have finished', 'had finished'], 2, 'Conclusão antes de um marco futuro: future perfect.'],
-    ['"This time tomorrow, they ___ to Recife."', ['will be flying', 'have flown', 'had flown', 'fly'], 0, 'Ação em andamento em um momento futuro: future continuous.'],
+    ['"This time tomorrow, they ___ to Recife." (action in progress)', ['will be flying', 'have flown', 'had flown', 'fly'], 0, 'Ação em andamento em um momento futuro: future continuous.'],
     ['"Before the inspection began, the team ___ for several hours."', ['has worked', 'had been working', 'will work', 'works'], 1, 'Duração anterior a um ponto passado: past perfect continuous.'],
     ['"How long ___ English before you moved to London?"', ['have you studied', 'had you been studying', 'will you study', 'do you study'], 1, 'A duração termina num ponto do passado (a mudança): past perfect continuous. "Have you studied" ligaria a duração ao presente.'],
     ['"I ___ this aircraft three times this month."', ['have flown', 'had flown', 'fly', 'will have fly'], 0, '"This month" é um período que ainda não terminou: present perfect. "Will have fly" está malformado (seria will have flown).'],
@@ -291,10 +296,10 @@ EEAR.add({
     ['Passe para o indireto: "Don\'t open the door," the sergeant said to me.', '<p>The sergeant told me <b>not to open</b> the door. Ordem negativa: told + objeto + not to + verbo.</p>']
   ],
   q: [
-    ['Direct: "I am tired." Reported: She said that she ___ tired.', ['is', 'was', 'has been', 'will be'], 1, 'Simple present recua para simple past.'],
-    ['Direct: "I will call you tomorrow." Reported: He said he ___ me ___.', ['will call / tomorrow', 'would call / the next day', 'would call / yesterday', 'called / tomorrow'], 1, 'Will → would; tomorrow → the next day.'],
+    ['Direct: "I am tired." Reported (with backshift): She said that she ___ tired.', ['is', 'was', 'has been', 'will be'], 1, 'Com backshift, o simple present recua para simple past.'],
+    ['Direct: "I will call you tomorrow." Reported (one week later): He said he ___ me ___.', ['will call / tomorrow', 'would call / the next day', 'would call / yesterday', 'called / tomorrow'], 1, 'Will → would; como o relato é feito uma semana depois, tomorrow → the next day.'],
     ['Direct: "Where do you work?" Reported: She asked me ___.', ['where do I work', 'where I worked', 'where did I work', 'where I work did'], 1, 'Pergunta indireta usa ordem afirmativa e não usa do/did.'],
-    ['"The cadet blamed ___ for the mistake."', ['him', 'his', 'himself', 'he'], 2, 'Sujeito e objeto são a mesma pessoa: voz/construção reflexiva.'],
+    ['"The cadet knew the mistake was his own, so he blamed ___ for it."', ['him', 'his', 'himself', 'he'], 2, 'Sujeito e objeto são a mesma pessoa: voz/construção reflexiva.'],
     ['Choose the emphatic sentence.', ['She knows the rule.', 'She does know the rule.', 'She is knowing the rule.', 'She do knows the rule.'], 1, 'Ênfase no presente: does + verbo base.'],
     ['Direct: "Close the door," the officer told me. Reported: The officer told me ___ the door.', ['close', 'to close', 'closing', 'closed'], 1, 'Ordem no discurso indireto: told + objeto + to + verbo.'],
     ['Direct: "Don\'t touch the panel," she said to us. Reported: She told us ___ the panel.', ['not to touch', 'don\'t touch', 'to not touching', 'no touch'], 0, 'Ordem negativa: told + objeto + not to + verbo.'],

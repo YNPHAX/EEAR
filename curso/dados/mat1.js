@@ -20,7 +20,7 @@ EEAR.add({
 </ul>
 <h3>Intervalos</h3>
 <p>[a, b] fechado (inclui extremos); (a, b) ou ]a, b[ aberto; [a, b) semiaberto. Para unir ou intersectar, desenhe os intervalos numa reta.</p>
-<p class="dica">√9 = 3 é racional; √5 é irracional. Raiz de número que não é quadrado perfeito é irracional.</p>`,
+<p class="dica">√9 = 3 é racional; √5 é irracional. A raiz quadrada de um número natural que não é quadrado perfeito é irracional. Para frações a regra não vale: √(1/4) = 1/2 é racional.</p>`,
   ex: [
     ['Numa turma de 50 alunos, 30 gostam de Física, 25 de Matemática e 8 não gostam de nenhuma. Quantos gostam das duas?', '<p>Gostam de pelo menos uma: 50 − 8 = 42. Então 42 = 30 + 25 − x → x = <b>13</b>.</p>'],
     ['Determine a fração geratriz de 0,4545…', '<p>Período 45 (dois algarismos): 45/99 = <b>5/11</b>.</p>'],
@@ -125,7 +125,7 @@ EEAR.add({
 </ul>
 <h3>Inequação do 2º grau</h3>
 <p>Ache as raízes e faça o estudo do sinal. Para a &gt; 0, a função é negativa entre as raízes e positiva fora delas. Ex.: x² − 9 &lt; 0 → −3 &lt; x &lt; 3.</p>
-<p class="dica">Problemas de "altura máxima", "lucro máximo" e "área máxima" são sempre o y do vértice. "Em que instante" ou "quantas unidades" é o x do vértice.</p>`,
+<p class="dica">Se a grandeza é dada por uma função quadrática com a &lt; 0 e o vértice está no domínio permitido, "altura máxima", "lucro máximo" e "área máxima" são o y do vértice; "em que instante" ou "quantas unidades" é o x do vértice. Se o problema limita os valores de x e deixa o vértice de fora, o máximo não é o y do vértice: analise os extremos do intervalo.</p>`,
   ex: [
     ['Determine a função afim cujo gráfico passa por (1, 3) e (3, 7).', '<p>a = (7 − 3)/(3 − 1) = 2. Em (1, 3): 3 = 2·1 + b → b = 1. Logo <b>f(x) = 2x + 1</b>.</p>'],
     ['Uma bola tem altura h(t) = −5t² + 20t (metros, t em segundos). Qual a altura máxima?', '<p>t<sub>v</sub> = −20/(2·(−5)) = 2 s. h(2) = −20 + 40 = <b>20 m</b>.</p>'],

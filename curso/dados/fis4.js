@@ -173,7 +173,7 @@ EEAR.add({
 <ul>
 <li>Nós: a soma das correntes que chegam é igual à soma das que saem.</li>
 <li>Malhas: a soma das tensões numa malha fechada é zero.</li>
-<li>Ponte equilibrada (galvanômetro marca zero): R₁·R₃ = R₂·R₄ (produtos cruzados iguais).</li>
+<li>Ponte equilibrada (galvanômetro marca zero): R₁·R₃ = R₂·R₄, com os resistores numerados em sequência ao redor do losango. Ou seja, os produtos dos resistores de lados <b>opostos</b> são iguais, qualquer que seja a numeração da figura.</li>
 </ul>
 <p class="dica">Em circuitos mistos, resolva de dentro para fora: primeiro os paralelos, depois some com os de série.</p>`,
   ex: [
@@ -248,7 +248,7 @@ EEAR.add({
     ['Um fio de 0,5 m, com corrente de 5 A, está perpendicular a um campo de 0,2 T. A força sobre ele é', ['0,5 N', '2 N', '5 N', '0,1 N'], 0, 'F = B·i·L = 0,2·5·0,5 = 0,5 N.'],
     ['Dois fios paralelos percorridos por correntes no mesmo sentido', ['se repelem.', 'se atraem.', 'não interagem.', 'giram.'], 1, 'Correntes de mesmo sentido: atração.'],
     ['Um transformador tem 100 espiras no primário e 500 no secundário. Ligado a 110 V, fornece', ['22 V', '110 V', '550 V', '5500 V'], 2, 'U₂ = 110·500/100 = 550 V.'],
-    ['Um transformador não funciona ligado a uma bateria (corrente contínua) porque', ['a tensão é muito baixa.', 'não há variação de fluxo magnético.', 'a corrente é alta demais.', 'a bateria não tem polos.'], 1, 'A indução exige fluxo variável, que só a corrente alternada produz.'],
+    ['Um transformador não funciona ligado a uma bateria (corrente contínua) porque', ['a tensão é muito baixa.', 'não há variação de fluxo magnético.', 'a corrente é alta demais.', 'a bateria não tem polos.'], 1, 'A indução exige fluxo variável. A corrente contínua constante da bateria produz fluxo constante e não mantém tensão no secundário.'],
     ['O fluxo magnético numa espira varia de 0,5 Wb para 0,1 Wb em 0,2 s. A fem induzida tem módulo', ['0,08 V', '2 V', '3 V', '0,4 V'], 1, '|ε| = ΔΦ/Δt = 0,4/0,2 = 2 V.']
   ],
   fc: [

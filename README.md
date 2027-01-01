@@ -38,7 +38,7 @@ No próximo push na `main`, o site sai com o login. O progresso de cada aluno fi
 ## O que tem no curso
 
 - **69 módulos** seguindo o conteúdo programático da prova: Português (15), Inglês (16), Matemática (20) e Física (18). Em Inglês, o aluno escolhe a opção do edital em Plano › Configuração: o CFS normal (nível básico) mostra 13 aulas, e o BCT (nível intermediário) mostra 15.
-- Em cada módulo: teoria resumida com fórmulas e regras, o que mais cai na prova, exemplos resolvidos, **quiz** com correção comentada (10 questões na maioria das aulas; de 5 a 14 nas demais) e flashcards.
+- Em cada módulo: teoria resumida com fórmulas e regras, o que mais cai na prova, exemplos resolvidos, **quiz** com correção comentada (10 questões na maioria das aulas; de 9 a 14 nas demais) e flashcards.
 - **Regra dos 80%**: o módulo só conta como dominado com 80% de acerto no quiz (8 em 10 na maioria das aulas). A meta nos simulados é nota 8,0 em cada matéria (o mínimo do edital é 5,0 em cada matéria e média 5,0).
 - **Meta de aprovação até 2027**: a prova alvo pode ser o CFS 2/2027 (22/11/2026), o CFS 1/2028 (estimado para 30/05/2027) ou o CFS 2/2028 (estimado para 21/11/2027). As provas anteriores à prova alvo entram no plano como dia de prova real.
 - **Cronograma automático em ciclos**: ciclo 1 com a teoria completa, ciclo 2 de revisão ativa de todos os módulos, ciclo 3 com o que mais cai, simulados semanais e reta final de revisão. Ele se ajusta às horas por dia, aos dias da semana e ao resultado do diagnóstico.
@@ -52,7 +52,7 @@ No próximo push na `main`, o site sai com o login. O progresso de cada aluno fi
 
 - **Apostila digital**: as páginas originais das três apostilas do curso (CFS, CFS/BCT e CFS 2), organizadas em 309 conjuntos de exercícios (em sala, para casa, units e tests de Inglês, incluindo provas reais da EEAR). Cada conjunto tem folha de respostas A–D corrigida pelo gabarito impresso do livro (4.668 questões de múltipla escolha), meta de 80%, opção de refazer só as erradas e ligação com os módulos do curso. Os exercícios em sala e as units entram no ciclo 1 do plano, e os para casa e as provas reais entram no ciclo 2.
 
-São 689 questões inéditas no estilo da EEAR, 542 flashcards e 209 exemplos resolvidos. A apostila digital só existe na versão pessoal (artifact).
+São 700 questões inéditas no estilo da EEAR, 542 flashcards e 209 exemplos resolvidos. A apostila digital só existe na versão pessoal (artifact).
 
 O material das apostilas (imagens das páginas, índice e gabarito) não fica neste repositório, só no artifact (privado), sem a marca do curso, a partir dos PDFs.
 

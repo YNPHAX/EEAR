@@ -39,7 +39,7 @@ EEAR.add({
 <li>Desconfie de alternativas com <b>sempre, nunca, todos, apenas, somente</b>: costumam extrapolar o texto.</li>
 <li>Elimine as que <b>extrapolam</b> (dizem mais do que o texto), <b>reduzem</b> (pegam só um detalhe) ou <b>contradizem</b> o texto.</li>
 </ol>
-<p class="dica">A alternativa correta quase sempre é uma paráfrase (o mesmo sentido com outras palavras). Se ela traz uma ideia nova, mesmo verdadeira no mundo real, provavelmente está errada.</p>`,
+<p class="dica">A alternativa correta precisa de apoio explícito ou inferencial no texto. Uma conclusão não escrita pode ser válida se decorrer do texto; informação externa sem esse apoio é extrapolação.</p>`,
   ex: [
     ['"Embora a chuva tenha atrasado o voo, os passageiros desembarcaram tranquilos." Que relação de sentido o conectivo <i>embora</i> estabelece?', '<p><i>Embora</i> introduz uma <b>concessão</b>: um fato que poderia impedir o outro, mas não impede. A chuva atrasou o voo, e mesmo assim os passageiros ficaram tranquilos.</p>'],
     ['"O professor finalmente chegou." Qual informação está pressuposta?', '<p>O advérbio <i>finalmente</i> pressupõe que havia uma <b>espera</b> e que a chegada demorou ou era aguardada.</p>'],
@@ -55,7 +55,7 @@ EEAR.add({
     ['<div class="txt">Dormir bem na véspera da prova não é luxo: a memória consolida durante o sono o que foi estudado. Quem troca a noite por mais algumas horas de leitura costuma render menos no dia seguinte.</div>A ideia central do texto é que', ['estudar à noite é sempre inútil.', 'o sono adequado favorece o desempenho na prova.', 'apenas quem dorme oito horas é aprovado.', 'a leitura prejudica a memória.'], 1, 'O texto defende que dormir bem ajuda a consolidar a memória e a render na prova. As alternativas com "sempre" e "apenas" extrapolam o texto.'],
     ['Em "Embora tenha estudado pouco, Ana foi aprovada", a oração iniciada por "embora" expressa', ['causa.', 'consequência.', 'concessão.', 'finalidade.'], 2, '"Embora" é conjunção concessiva: apresenta um fato contrário que não impede a aprovação.'],
     ['Sobre a frase "A gente vamos chegar cedo", dita numa conversa informal, é correto afirmar que', ['é um erro de português sem nenhuma explicação.', 'representa uma variedade linguística que não segue a concordância da norma-padrão.', 'segue a norma-padrão, pois "a gente" é plural.', 'é exclusiva da língua escrita formal.'], 1, 'É uma variante legítima da fala, mas a norma-padrão pede "a gente vai", porque "a gente" leva o verbo para a 3ª pessoa do singular.'],
-    ['Numa questão de interpretação, uma alternativa traz uma informação verdadeira no mundo real, mas que o texto não menciona. Essa alternativa deve ser considerada', ['correta, pois a informação é verdadeira.', 'incorreta, pois extrapola o texto.', 'correta, se tiver a palavra "sempre".', 'correta, se for a mais longa.'], 1, 'A resposta precisa estar apoiada no texto. Informação externa, mesmo verdadeira, é extrapolação.']
+    ['Numa questão de interpretação, uma alternativa traz uma informação verdadeira no mundo real, mas que o texto não menciona nem permite inferir. Essa alternativa deve ser considerada', ['correta, pois a informação é verdadeira.', 'incorreta, pois extrapola o texto.', 'correta, se tiver a palavra "sempre".', 'correta, se for a mais longa.'], 1, 'A resposta precisa de apoio explícito ou inferencial no texto. Uma informação externa que ele não permite concluir é extrapolação, mesmo que verdadeira.']
   ],
   fc: [
     ['Em "O cabo <b>voltou a</b> chegar atrasado", o que está pressuposto? E o que pode estar subentendido se o sargento comenta "Já são oito horas, cabo"?', 'Pressuposto: ele já havia se atrasado antes (garantido por "voltou a"). Subentendido: uma cobrança pelo atraso, que depende do contexto e pode ser negada.', 2],
@@ -84,24 +84,25 @@ EEAR.add({
 <h3>Encontros vocálicos</h3>
 <ul>
 <li><b>Ditongo</b> (vogal + semivogal na mesma sílaba). Decrescente: vogal primeiro (p<b>ai</b>, c<b>éu</b>). Crescente: semivogal primeiro (sé-<b>rie</b>, á-<b>gua</b>). Pode ser oral ou nasal (m<b>ão</b>, c<b>ãe</b>s).</li>
-<li><b>Tritongo</b> (semivogal + vogal + semivogal): Paragu<b>ai</b>, sag<b>uão</b>, enxág<b>uam</b>.</li>
+<li><b>Tritongo</b> (semivogal + vogal + semivogal): Parag<b>uai</b>, sag<b>uão</b>, enxág<b>uam</b>.</li>
 <li><b>Hiato</b> (duas vogais em sílabas diferentes): sa-<b>ú</b>-de, co-<b>o</b>-pe-rar, ra-<b>i</b>-nha, vo-o.</li>
 </ul>
 <h3>Encontros consonantais</h3>
 <p>Duas ou mais consoantes seguidas, cada uma com seu som. Na mesma sílaba (perfeitos): <b>pr</b>a-to, <b>bl</b>o-co, <b>cl</b>a-ro. Em sílabas diferentes (imperfeitos): a<b>d-v</b>o-ga-do, ri<b>t-m</b>o, o<b>p-ç</b>ão.</p>
 <h3>Dígrafos (duas letras, um fonema)</h3>
 <ul>
-<li>Consonantais: <b>ch, lh, nh, rr, ss, sc, sç, xc, xs, gu, qu</b> (estes dois só quando o <i>u</i> não é pronunciado: <i>guerra, queijo</i>; em <i>água</i> e <i>quando</i> o <i>u</i> soa, então não há dígrafo).</li>
-<li>Vocálicos (nasais): <b>am, an, em, en, im, in, om, on, um, un</b> antes de consoante ou no fim: c<b>an</b>to, t<b>em</b>po, b<b>om</b>.</li>
+<li>Consonantais: <b>ch, lh, nh, rr, ss, sc, sç, xc, xs, gu, qu</b>. As sequências só são dígrafos quando representam um único fonema: sc em nascer, mas não em escada; gu e qu só quando o <i>u</i> não é pronunciado: <i>guerra, queijo</i>; em <i>água</i> e <i>quando</i> o <i>u</i> soa, então não há dígrafo.</li>
+<li>Vocálicos (nasais): <b>am, an, em, en, im, in, om, on, um, un</b>, quando m/n apenas nasalizam a vogal: c<b>an</b>to, t<b>em</b>po, b<b>om</b>. Nem toda terminação é dígrafo: em cantam e também, am/em representam ditongos nasais.</li>
 </ul>
 <p>Dígrafo não é encontro consonantal: em <i>chave</i> há duas letras e um só som.</p>
 <h3>Divisão silábica</h3>
 <div class="f">SEPARAM: rr, ss, sc, sç, xc, xs · vogais de hiato · consoantes de encontro imperfeito<br>car-ro · pás-sa-ro · nas-cer · des-ça · ex-ce-ção · sa-ú-de · rit-mo · ad-vo-ga-do<br><br>NÃO SEPARAM: ditongos e tritongos · ch, lh, nh, gu, qu · encontros com l ou r (pr, bl, tr…)<br>ca-dei-ra · Pa-ra-guai · fi-lho · ga-li-nha · guer-ra · pe-dra · psi-co-lo-gi-a</div>
+<p>Os grupos com l ou r ficam juntos quando formam um encontro na mesma sílaba; há casos de separação, como sub-lu-nar.</p>
 <h3>Tonicidade</h3>
 <p>Pela posição da sílaba tônica: <b>oxítona</b> (última: ca-fé, ra-paz), <b>paroxítona</b> (penúltima: me-sa, ca-ráter), <b>proparoxítona</b> (antepenúltima: mé-di-co, lâm-pa-da).</p>
 <p class="dica">Para contar fonemas, fale a palavra devagar. Lembre: h inicial não soa, dígrafo vale um som, x pode valer dois (/ks/ em táxi, tórax).</p>`,
   ex: [
-    ['Quantas letras e fonemas há em <i>guerra</i>?', '<p>6 letras (g-u-e-r-r-a) e 4 fonemas: /g/ /e/ /r̄/ /a/. São dois dígrafos: <b>gu</b> e <b>rr</b>.</p>'],
+    ['Quantas letras e fonemas há em <i>guerra</i>?', '<p>6 letras (g-u-e-r-r-a) e 4 fonemas: /g/ /ɛ/ /r̄/ /a/. São dois dígrafos: <b>gu</b> e <b>rr</b>.</p>'],
     ['Divida <i>exceção</i> e <i>pássaro</i> em sílabas.', '<p><b>ex-ce-ção</b> (xc separa) e <b>pás-sa-ro</b> (ss separa).</p>'],
     ['Classifique o encontro vocálico de <i>saguão</i>.', '<p>sa-<b>guão</b>: u (semivogal) + a (vogal) + o (semivogal) = <b>tritongo</b> nasal.</p>']
   ],
@@ -112,7 +113,7 @@ EEAR.add({
     ['A divisão silábica está correta em', ['ca-rro', 'pá-ssa-ro', 'ex-ce-ção', 'ri-tmo'], 2, 'xc separa: ex-ce-ção. Também separam rr (car-ro), ss (pás-sa-ro) e o encontro tm (rit-mo).'],
     ['Há tritongo em', ['Paraguai.', 'saída.', 'poesia.', 'piano.'], 0, 'Pa-ra-guai: u (semivogal) + a (vogal) + i (semivogal) na mesma sílaba.'],
     ['Em "sério", o encontro "io" é', ['hiato.', 'ditongo crescente.', 'ditongo decrescente.', 'tritongo.'], 1, 'Sé-rio: semivogal i + vogal o na mesma sílaba = ditongo crescente.'],
-    ['O número de fonemas de "chinelo" é', ['7', '6', '5', '8'], 1, 'Ch é um fonema: /ʃ/ /i/ /n/ /e/ /l/ /o/ = 6 fonemas em 7 letras.'],
+    ['O número de fonemas de "chinelo" é', ['7', '6', '5', '8'], 1, 'Ch é um fonema: /ʃ/ /i/ /n/ /ɛ/ /l/ /o/ = 6 fonemas em 7 letras.'],
     ['São todas proparoxítonas:', ['médico, lâmpada, árvore', 'café, sofá, rapaz', 'mesa, caráter, lápis', 'médico, caráter, café'], 0, 'Médico, lâmpada e árvore têm a tônica na antepenúltima sílaba.'],
     ['Assinale a alternativa em que o "u" não é pronunciado, formando dígrafo.', ['tranquilo', 'aguentar', 'queijo', 'linguiça'], 2, 'Em "queijo" o u é mudo (dígrafo qu). Em tranquilo, aguentar e linguiça o u é pronunciado.'],
     ['A palavra "psicologia" se divide em', ['p-si-co-lo-gi-a', 'psi-co-lo-gi-a', 'ps-i-co-lo-gi-a', 'psi-co-lo-gia'], 1, 'O encontro inicial ps fica na mesma sílaba: psi-co-lo-gi-a (o "ia" final é hiato).']
@@ -138,11 +139,11 @@ EEAR.add({
 <tr><td>Oxítonas</td><td>terminam em a(s), e(s), o(s), em, ens</td><td>sofá, café, avó, também, parabéns</td></tr>
 <tr><td>Monossílabos tônicos</td><td>terminam em a(s), e(s), o(s)</td><td>pá, pé, pó, mês, nós</td></tr>
 </tbody></table></div>
-<p>Paroxítonas terminadas em <b>a, e, o, em, ens</b> não levam acento: mesa, item, itens, hifens.</p>
+<p>Pelas regras gerais, paroxítonas terminadas em <b>a(s), e(s), o(s), em, ens</b> não levam acento, salvo regras especiais, como as de hiato, ditongo ou acento diferencial: mesa, item, itens, hifens.</p>
 <h3>Casos especiais</h3>
 <ul>
 <li><b>Ditongos abertos éi, ói, éu</b>: acentuados só em oxítonas e monossílabos (papéis, herói, céu, dói). Nas paroxítonas o acento caiu: <b>ideia, assembleia, heroico, jiboia, plateia</b>.</li>
-<li><b>Hiato com i ou u tônico</b>: acentua quando o i/u fica sozinho na sílaba ou com s (sa-í-da, sa-ú-de, ba-ú, pa-ís). Não acentua antes de <b>nh</b> (rainha, moinho), nem nas paroxítonas em que o i/u vem depois de ditongo decrescente (feiura, baiuca). Oxítonas mantêm: Piauí, tuiuiú.</li>
+<li><b>Hiato com i ou u tônico</b>: acentua quando o i/u fica sozinho na sílaba ou com s (sa-í-da, sa-ú-de, ba-ú, pa-ís). Não acentua antes de <b>nh</b> (rainha, moinho), em hiatos de vogais iguais (xiita, sucuuba), nem nas paroxítonas em que o i/u vem depois de ditongo decrescente (feiura, baiuca). Oxítonas mantêm: Piauí, tuiuiú.</li>
 <li><b>Hiatos ee e oo</b>: sem acento: creem, leem, deem, veem, voo, enjoo.</li>
 <li><b>Acento diferencial que continua</b>: <b>pôr</b> (verbo) x por (preposição); <b>pôde</b> (passado) x pode (presente); <b>têm, vêm</b> (plural) x tem, vem; derivados: ele mantém / eles mantêm, ele intervém / eles intervêm.</li>
 <li><b>Acento diferencial que caiu</b>: para (verbo), pelo, polo, pera.</li>
@@ -160,17 +161,18 @@ EEAR.add({
 <li><b>mau</b> (adjetivo, oposto de bom) x <b>mal</b> (advérbio, oposto de bem; ou substantivo): <i>mau aluno; comportou-se mal; o mal do século.</i></li>
 <li><b>mas</b> (porém) x <b>mais</b> (quantidade).</li>
 <li><b>há</b> (tempo passado, = faz) x <b>a</b> (tempo futuro ou distância): <i>Saiu há dez minutos. Daqui a dez minutos. Fica a dois quilômetros.</i></li>
-<li><b>onde</b> (lugar em que está) x <b>aonde</b> (lugar para onde se vai, com verbos de movimento): <i>Onde você mora? Aonde você vai?</i></li>
+<li><b>onde</b> (em que lugar) x <b>aonde</b> (a que lugar, quando a regência exige a preposição a). Movimento, por si só, não exige aonde: <i>Onde você entrou?</i> (entrar em). Exemplos: <i>Onde você mora? Aonde você vai?</i></li>
 <li><b>a fim de</b> (finalidade) x <b>afim</b> (semelhante).</li>
 <li><b>senão</b> (caso contrário, a não ser) x <b>se não</b> (se + não, condição).</li>
 </ul>
 <h3>Hífen com prefixos (o essencial)</h3>
 <ul>
-<li>Prefixo termina na mesma vogal que inicia a palavra → hífen: micro-ondas, anti-inflamatório.</li>
-<li>Vogais diferentes → junto: autoescola, infraestrutura, extraoficial.</li>
-<li>Palavra iniciada por <b>h</b> → hífen: anti-higiênico, super-homem.</li>
+<li>Em geral, prefixo termina na mesma vogal que inicia a palavra → hífen: micro-ondas, anti-inflamatório.</li>
+<li>Com prefixos átonos, em geral, vogais diferentes → junto: autoescola, infraestrutura, extraoficial.</li>
+<li>Em geral, palavra iniciada por <b>h</b> → hífen: anti-higiênico, super-homem.</li>
 <li>Prefixo terminado em vogal + palavra iniciada por r ou s → junto, dobrando a letra: antirrugas, contrassenso, minissaia.</li>
-<li>Prefixo <b>co</b> → em geral junto: coordenar, cooperar, coerdeiro.</li>
+<li>Prefixo <b>co-</b> → em geral junto, mesmo antes de o: coordenar, cooperar, coerdeiro. Também se juntam re- e pre- átonos antes de e: reescrever, preexistente. Há formações que perdem o h, sem hífen: desumano, inábil.</li>
+<li>Prefixos tônicos pré-, pós- e pró- mantêm o hífen quando o segundo elemento é autônomo: pré-escolar, pós-operatório, pró-europeu.</li>
 </ul>
 <p class="dica">A EEAR adora as paroxítonas com ditongo aberto que perderam o acento (ideia, heroico) e o "pôr" com acento. Guarde também que "têm" e "vêm" são plural.</p>`,
   ex: [
@@ -273,7 +275,7 @@ EEAR.add({
 <li><b>Comum de dois gêneros</b>: o artigo marca o gênero: o/a estudante, o/a artista, o/a colega.</li>
 <li><b>Sobrecomum</b>: uma forma e um artigo para os dois sexos: a criança, a vítima, o indivíduo, a testemunha.</li>
 <li><b>Epiceno</b>: animais com uma só forma: a cobra macho/fêmea, o jacaré macho/fêmea.</li>
-<li>Mudança de sentido: <i>o capital</i> (dinheiro)/<i>a capital</i> (cidade); <i>o cabeça</i> (líder)/<i>a cabeça</i>; <i>o grama</i> (peso)/<i>a grama</i> (planta).</li>
+<li>Mudança de sentido: <i>o capital</i> (dinheiro)/<i>a capital</i> (cidade); <i>o cabeça</i> (líder)/<i>a cabeça</i>; <i>o grama</i> (unidade de massa)/<i>a grama</i> (planta).</li>
 </ul>
 <h4>Plural</h4>
 <ul>
@@ -298,7 +300,7 @@ EEAR.add({
 <h3>Artigo</h3>
 <p>Definido (o, a, os, as) particulariza; indefinido (um, uma, uns, umas) generaliza. O artigo transforma qualquer palavra em substantivo: <i>o sim</i>, <i>um não</i>, <i>o amanhã</i>.</p>
 <h3>Numeral</h3>
-<p>Cardinal (três), ordinal (terceiro), multiplicativo (triplo), fracionário (um terço). Leitura: até o décimo usa-se ordinal, depois cardinal: <i>Pio X</i> (décimo), <i>século XXI</i> (vinte e um), <i>artigo 9º</i> (nono), <i>artigo 10</i> (dez). Se o numeral vem antes do substantivo, é sempre ordinal: <i>o vigésimo capítulo</i>.</p>
+<p>Cardinal (três), ordinal (terceiro), multiplicativo (triplo), fracionário (um terço). Na designação de papas, soberanos, séculos e capítulos, com numeral posposto, lê-se ordinal até dez e cardinal daí em diante: <i>Pio X</i> (décimo), <i>século XXI</i> (vinte e um). Em artigos de lei, usa-se ordinal até nove e cardinal a partir de dez: <i>artigo 9º</i> (nono), <i>artigo 10</i> (dez). Nessas designações, se a ordem é expressa antes do substantivo, usa-se ordinal: <i>o vigésimo capítulo</i>. Isso não impede cardinais antes de substantivos para indicar quantidade: <i>três alunos</i>.</p>
 <p class="dica">Os plurais de compostos e de adjetivos de cor são campeões de pegadinha. Pergunte sempre: é verbo? (não varia) Tem preposição? (varia o primeiro) É cor + substantivo? (não varia).</p>`,
   ex: [
     ['Qual o plural de "guarda-roupa" e de "guarda-noturno"?', '<p><b>guarda-roupas</b> (guarda é verbo, não varia) e <b>guardas-noturnos</b> (guarda é substantivo, noturno é adjetivo: os dois variam).</p>'],
@@ -310,7 +312,7 @@ EEAR.add({
     ['O plural está correto em', ['guardas-chuvas', 'couve-flores', 'pés de moleque', 'abaixos-assinados'], 2, 'Com preposição, só o primeiro elemento varia: pés de moleque. O certo seria guarda-chuvas, couves-flores e abaixo-assinados.'],
     ['A locução adjetiva "de ilha" corresponde ao adjetivo', ['insular.', 'fluvial.', 'isolado.', 'litorâneo.'], 0, 'Insular significa "relativo a ilha". Fluvial é relativo a rio, e litorâneo, ao litoral.'],
     ['Está correta a concordância do adjetivo composto em', ['camisas verdes-claras', 'camisas verde-claras', 'camisas verdes-clara', 'camisas verde-clara'], 1, 'Nos adjetivos compostos só o último elemento varia: verde-claras.'],
-    ['O superlativo absoluto sintético de "amigo" é', ['amiguíssimo, apenas.', 'amicíssimo (forma erudita).', 'mais amigo.', 'amigão.'], 1, 'A forma erudita é amicíssimo. "Amiguíssimo" é usada na fala, mas a gramática registra amicíssimo como forma culta.'],
+    ['A forma erudita do superlativo absoluto sintético do adjetivo "amigo" é', ['amiguíssimo.', 'amicíssimo.', 'mais amigo.', 'amigão.'], 1, 'Amicíssimo é a forma erudita; amiguíssimo também é um superlativo válido, de formação regular. A questão pede especificamente a forma erudita.'],
     ['Em "O amanhã a Deus pertence", a palavra "amanhã" é', ['advérbio.', 'substantivo, pela presença do artigo.', 'adjetivo.', 'numeral.'], 1, 'O artigo "o" substantiva o advérbio "amanhã": derivação imprópria.'],
     ['A leitura correta de "Papa João XXIII" é', ['João vigésimo terceiro', 'João vinte e três', 'João vigésimo três', 'João vinte e terceiro'], 1, 'Acima de dez, nomes de papas e reis leem-se com cardinal: João vinte e três.'],
     ['O substantivo que muda de sentido conforme o gênero é', ['estudante', 'capital', 'vítima', 'cobra'], 1, '"O capital" é dinheiro; "a capital" é a cidade sede de governo.'],

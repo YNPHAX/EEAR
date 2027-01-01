@@ -5,11 +5,11 @@ EEAR.add({
 <h3>Trabalho de uma força</h3>
 <div class="f">τ = F · d · cos θ   (θ = ângulo entre força e deslocamento)<br>Trabalho do peso: τ<sub>P</sub> = ± m·g·h  (positivo descendo, negativo subindo)<br>Força perpendicular ao deslocamento (normal, centrípeta): τ = 0<br>Gráfico F × d: a área é o trabalho</div>
 <h3>Energias</h3>
-<div class="f">Cinética: E<sub>c</sub> = m·v²/2<br>Potencial gravitacional: E<sub>p</sub> = m·g·h<br>Potencial elástica: E<sub>el</sub> = k·x²/2<br>Mecânica: E<sub>m</sub> = E<sub>c</sub> + E<sub>p</sub></div>
+<div class="f">Cinética: E<sub>c</sub> = m·v²/2<br>Potencial gravitacional: E<sub>p</sub> = m·g·h<br>Potencial elástica: E<sub>el</sub> = k·x²/2<br>Mecânica: E<sub>m</sub> = E<sub>c</sub> + E<sub>p</sub> + E<sub>el</sub></div>
 <h3>Teoremas e conservação</h3>
 <ul>
 <li><b>Teorema da energia cinética</b>: τ<sub>resultante</sub> = ΔE<sub>c</sub>.</li>
-<li><b>Conservação</b>: sem atrito e resistência do ar, E<sub>m</sub> inicial = E<sub>m</sub> final. Queda de altura h a partir do repouso: v = √(2gh), sem depender da massa.</li>
+<li><b>Conservação</b>: quando só o peso e a força elástica realizam trabalho (sem atrito, resistência do ar, motor ou empurrão), E<sub>m</sub> inicial = E<sub>m</sub> final. Queda de altura h a partir do repouso: v = √(2gh), sem depender da massa.</li>
 <li>Com atrito, a energia mecânica diminui e vira energia térmica: τ<sub>atrito</sub> = E<sub>m final</sub> − E<sub>m inicial</sub>.</li>
 </ul>
 <h3>Potência e rendimento</h3>
@@ -55,7 +55,7 @@ EEAR.add({
 <p>Num sistema isolado (forças externas nulas ou desprezíveis, como em explosões e colisões rápidas): <b>Q<sub>antes</sub> = Q<sub>depois</sub></b>.</p>
 <ul>
 <li>Recuo de arma: 0 = m<sub>bala</sub>·v<sub>bala</sub> + M<sub>arma</sub>·V<sub>arma</sub>.</li>
-<li>Explosão de corpo em repouso: as partes saem com quantidades de movimento iguais e opostas.</li>
+<li>Explosão de corpo em repouso: a soma vetorial das quantidades de movimento das partes é zero. Com só duas partes, elas saem com quantidades de movimento de mesmo módulo e sentidos opostos.</li>
 </ul>
 <h3>Colisões</h3>
 <div class="f">Coeficiente de restituição: e = (velocidade relativa de afastamento) / (velocidade relativa de aproximação)</div>
@@ -155,7 +155,8 @@ EEAR.add({
 <div class="f">M = F · d   (d = distância perpendicular do eixo à linha de ação da força)</div>
 <p>Força aplicada no próprio eixo não gera momento. Quanto maior o braço, menor a força necessária para o mesmo momento (por isso chaves de roda longas facilitam).</p>
 <h3>Equilíbrio do corpo extenso</h3>
-<div class="f">ΣF = 0 (não translada)   e   ΣM = 0 (não gira) em relação a qualquer ponto</div>
+<div class="f">ΣF = 0 (sem aceleração)   e   ΣM = 0 (sem aceleração angular) em relação a qualquer ponto</div>
+<p>No equilíbrio estático, o corpo está em repouso: não translada nem gira. Resultante nula também permite movimento retilíneo uniforme (equilíbrio dinâmico).</p>
 <p>Escolha como polo o ponto onde há uma força desconhecida: ela some da equação dos momentos.</p>
 <h3>Alavancas</h3>
 <div class="tbl"><table><tbody>
@@ -186,7 +187,7 @@ EEAR.add({
     ['Uma força aplicada exatamente sobre o eixo de rotação produz momento', ['máximo.', 'nulo.', 'igual à força.', 'negativo.'], 1, 'd = 0 → M = 0.']
   ],
   fc: [
-    ['Momento de uma força', 'M = F·d (d perpendicular ao eixo).'],
+    ['Momento de uma força', 'M = F·d (d = distância perpendicular do eixo à linha de ação da força).'],
     ['Equilíbrio do corpo extenso', 'ΣF = 0 e ΣM = 0.'],
     ['Na tesoura e no alicate, onde fica o apoio em relação à força das mãos e à resistência? Que tipo de alavanca são?', 'O apoio (a articulação) fica entre a força das mãos e a resistência (o que é cortado ou apertado): alavanca interfixa, como a gangorra.', 2],
     ['No quebra-nozes, a noz fica entre a articulação e as mãos. Que tipo de alavanca é? Por que ajuda a quebrar a noz?', 'Inter-resistente (resistência no meio). O braço da força é maior que o da resistência, então a força das mãos é menor que a força aplicada na noz.', 2],

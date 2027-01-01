@@ -173,13 +173,13 @@ EEAR.add({
     ['"These tickets are not ___. ___ are in my bag."', ['our / Our', 'ours / Ours', 'our / Ours', 'ours / Our'], 1, 'Sem substantivo depois, usa-se o possessive pronoun: ours (os nossos).'],
     ['"The pilot ___ landed the plane was very experienced."', ['which', 'who', 'whose', 'where'], 1, 'Para pessoas como sujeito da oração relativa usa-se "who" (ou "that").'],
     ['Choose the correct sentence.', ['The company changed it\'s logo.', 'The company changed its logo.', 'The company changed their\'s logo.', 'The company changed it logo.'], 1, '"Its" é o possessivo de "it". "It\'s" = it is.'],
-    ['"He cut ___ while he was cooking."', ['him', 'his', 'himself', 'he'], 2, 'A ação volta para o sujeito: reflexive pronoun himself.'],
+    ['"He cut ___ while he was cooking." (he was the one who got hurt)', ['him', 'his', 'himself', 'he'], 2, 'A ação volta para o sujeito: reflexive pronoun himself.'],
     ['"Is there ___ in the hangar?" "No, there is ___."', ['somebody / anybody', 'anybody / nobody', 'nobody / anybody', 'everybody / somebody'], 1, 'Em perguntas usa-se any- (anybody); na resposta negativa com verbo afirmativo, no- (nobody).'],
     ['"The city ___ I was born is small."', ['which', 'where', 'who', 'whose'], 1, 'Para lugar usa-se "where" (onde).'],
     ['"Tell ___ the truth." (referring to Maria)', ['she', 'her', 'hers', 'herself'], 1, 'Depois do verbo, na função de objeto: her.'],
-    ['"The two pilots greeted ___ before the flight."', ['themselves', 'each other', 'theirs', 'them'], 1, 'Ação recíproca (um cumprimentou o outro): each other.'],
+    ['"The two pilots greeted ___ before the flight." (one greeted the other)', ['themselves', 'each other', 'theirs', 'them'], 1, 'Ação recíproca (um cumprimentou o outro): each other.'],
     ['"This is the woman ___ son is a cadet."', ['who', 'whom', 'whose', 'which'], 2, 'Relação de posse (cujo filho): whose.'],
-    ['"I did the project by ___." means that', ['I did it with friends.', 'I did it alone.', 'I did it for myself only.', 'I did not do it.'], 1, '"By myself" = sozinho, sem ajuda.'],
+    ['"I did the project by myself." means that', ['I did it with friends.', 'I did it alone.', 'I did it for myself only.', 'I did not do it.'], 1, '"By myself" = sozinho, sem ajuda.'],
     ['"___ does the flight take from São Paulo to Recife?"', ['How long', 'How many', 'How much', 'How often'], 0, '"How long" pergunta duração.']
   ],
   fc: [
@@ -199,7 +199,7 @@ EEAR.add({
   id: 'ING04', m: 'ing', n: 4, t: 'Adjetivos, advérbios e graus de comparação', peso: 2, h: 2.5,
   teoria: `
 <h3>Adjetivos</h3>
-<p>Não variam em gênero nem número (<i>a tall man, tall women</i>) e vêm antes do substantivo. Ordem quando há vários: <b>opinião – tamanho – idade – forma – cor – origem – material – finalidade</b>: <i>a beautiful small old round red Brazilian wooden dining table</i>.</p>
+<p>Não variam em gênero nem número (<i>a tall man, tall women</i>) e vêm antes do substantivo (<i>a red car</i>) ou depois de verbos de ligação, como <i>be</i>, <i>look</i> e <i>seem</i> (<i>the car is red</i>). Ordem quando há vários: <b>opinião – tamanho – idade – forma – cor – origem – material – finalidade</b>: <i>a beautiful small old round red Brazilian wooden dining table</i>.</p>
 <h3>Sinônimos e antônimos</h3>
 <p>A EEAR pode cobrar equivalência de sentido pelo contexto. Pares úteis: <i>big/large</i>, <i>begin/start</i>, <i>difficult/hard</i>, <i>quick/fast</i>; antônimos: <i>safe/dangerous</i>, <i>cheap/expensive</i>, <i>early/late</i>, <i>increase/decrease</i>. Confirme sempre pelo sentido da frase, não só por tradução isolada.</p>
 <h3>Comparativo e superlativo</h3>

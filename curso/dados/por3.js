@@ -36,7 +36,7 @@ EEAR.add({
 <li><b>Bastante</b>: adjetivo (= muitos) varia: <i>bastantes livros</i>; advérbio não varia: <i>bastante cansados</i>.</li>
 <li><b>É proibido / é necessário / é bom</b>: sem artigo, invariável: <i>É proibido entrada. Água é bom.</i> Com artigo, concorda: <i>É proibida <b>a</b> entrada. A água é boa.</i></li>
 </ul>
-<p class="dica">Pergunte sempre "quem faz a ação?" e localize o núcleo do sujeito, mesmo que ele esteja depois do verbo ou longe dele.</p>`,
+<p class="dica">Pergunte ao verbo "quem?" ou "o quê?" e localize o núcleo do sujeito, mesmo que ele esteja depois do verbo ou longe dele. O sujeito nem sempre pratica a ação (<i>Alugam-se salas</i>), e verbos impessoais, como <i>haver</i> (existir), não têm sujeito.</p>`,
   ex: [
     ['Corrija: "Faltou à prova muitos candidatos."', '<p>O sujeito é "muitos candidatos" (posposto). O verbo vai ao plural: "<b>Faltaram</b> à prova muitos candidatos".</p>'],
     ['"Seguem ___ os documentos" (anexo).', '<p>"Anexo" concorda com o substantivo: "Seguem <b>anexos</b> os documentos".</p>'],
@@ -106,7 +106,7 @@ EEAR.add({
 <li>Antes de "uma" (artigo indefinido): <i>fui a uma reunião</i>.</li>
 <li>Em palavras repetidas: <i>cara a cara, gota a gota</i>.</li>
 <li>"A" no singular antes de palavra no plural: <i>Falei a pessoas estranhas.</i></li>
-<li>Cidades sem artigo: <i>Vou a Roma</i> (volto <b>de</b> Roma). Com artigo: <i>Vou à Bahia</i> (volto <b>da</b> Bahia).</li>
+<li>Nomes de lugar sem artigo: <i>Vou a Roma</i> (volto <b>de</b> Roma). Com artigo: <i>Vou à Bahia</i> (volto <b>da</b> Bahia).</li>
 <li>"Casa" sem determinante e "terra" (oposta a bordo): <i>Voltei a casa. O marinheiro desceu a terra.</i> Com determinante: <i>Voltei à casa dos meus pais.</i></li>
 </ul>
 <h4>Crase facultativa</h4>
@@ -124,9 +124,9 @@ EEAR.add({
     ['"A decisão implica ___ mudanças" — completa corretamente a lacuna:', ['em', 'nas', '(nada: implica mudanças)', 'com'], 2, 'No sentido de acarretar, "implicar" é transitivo direto: implica mudanças.'],
     ['Assinale a frase correta quanto à crase.', ['Vou à Roma nas férias.', 'Vou a Bahia nas férias.', 'Vou à Bahia nas férias.', 'Volto à Recife amanhã.'], 2, 'Volto da Bahia → vou à Bahia. Volto de Roma, de Recife → sem crase.'],
     ['A regência do verbo "esquecer" está correta em', ['Esqueci do documento.', 'Esqueci-me o documento.', 'Esqueci-me do documento.', 'Me esqueci o documento.'], 2, 'Pronominal: esquecer-se de algo. Não pronominal: esquecer algo (esqueci o documento).'],
-    ['Em "A cidade ___ me refiro é Guaratinguetá", a lacuna se completa com', ['que', 'a que', 'à que', 'em que'], 1, 'Referir-se a algo: "a cidade a que me refiro" (ou "à qual me refiro"). Antes de "que" não há crase.'],
+    ['Em "A cidade ___ me refiro é Guaratinguetá", a lacuna se completa com', ['que', 'a que', 'à que', 'em que'], 1, 'Referir-se a algo: "a cidade a que me refiro" (ou "à qual me refiro"). Aqui o "a" é só preposição, por isso não há crase. "À que" só ocorre quando há também o "a" demonstrativo (= aquela): "Esta prova é igual à que fiz".'],
     ['A crase é facultativa em', ['Entreguei o livro à minha irmã.', 'Saí às 8h.', 'Fiquei à espera.', 'Refiro-me àquilo.'], 0, 'Antes de pronome possessivo feminino a crase é facultativa: à minha / a minha irmã.'],
-    ['A regência nominal está correta em', ['Ele é apto com o serviço.', 'O plano é favorável a todos.', 'Ela é residente à Rua Sete.', 'Estou ansioso de você.'], 1, '"Favorável a" está correto. O certo seria apto a/para, residente na Rua Sete, ansioso por.'],
+    ['A regência nominal está correta em', ['Ele é apto com o serviço.', 'O plano é favorável a todos.', 'Ela é residente à Rua Sete.', 'O programa é compatível ao sistema.'], 1, '"Favorável a" está correto. O certo seria apto a/para, residente na Rua Sete, compatível com o sistema.'],
     ['"O médico assistiu o paciente." Nessa frase, "assistir" significa', ['ver.', 'ajudar, dar assistência.', 'caber.', 'morar.'], 1, 'No sentido de ajudar, prestar assistência, "assistir" é transitivo direto.']
   ],
   fc: [
@@ -135,7 +135,7 @@ EEAR.add({
     ['Pela gramática tradicional, qual forma é recomendada: "A mudança implicará <b>em</b> custos" ou "A mudança implicará custos"?', '"Implicará custos": no sentido de acarretar, implicar é VTD na gramática tradicional. A forma com "em" é comum no Brasil e registrada por dicionários, mas não é a recomendada pela tradição.', 2],
     ['Complete com ou sem preposição: "O cabo aspira ___ promoção" (deseja) e "O atirador visou ___ alvo" (mirou).', 'Aspira à promoção (aspirar = desejar: VTI com a; a + a = crase). Visou o alvo (visar = mirar: VTD).', 2],
     ['Use a troca por palavra masculina para decidir a crase: "Fui ___ biblioteca" e "Comprei ___ revista."', 'Fui à biblioteca (fui ao museu: preposição + artigo). Comprei a revista (comprei o jornal: só artigo, sem preposição).', 2],
-    ['Crase com cidades', 'Volto da → à (Bahia). Volto de → a (Roma).'],
+    ['Crase com nomes de lugar', 'Volto da → à (Bahia). Volto de → a (Roma).'],
     ['Em qual frase o acento grave está <b>correto</b>?<br>a) Ficaram frente à frente.<br>b) Dirijo-me à Vossa Senhoria.<br>c) Saiu à uma hora da manhã.<br>d) Entregou o prêmio à todos.', 'c) Hora determinada: "à uma hora" (a + a). É proibida em palavras repetidas (frente a frente), antes de pronome de tratamento (a Vossa Senhoria) e antes de "todos".', 2],
     ['Classifique a crase como obrigatória ou facultativa: "Escrevi ___ Juliana", "Cheguei ___ noite" e "Andei até ___ praia."', 'À/a Juliana: facultativa (nome próprio feminino). À noite: obrigatória (locução feminina). Até à/a praia: facultativa (depois de "até").', 2]
   ]
@@ -213,7 +213,7 @@ EEAR.add({
 <ul>
 <li><b>Sinônimos</b> (sentido próximo) e <b>antônimos</b> (sentido oposto).</li>
 <li><b>Homônimos</b>: mesma pronúncia e/ou grafia, sentidos diferentes: <i>cela/sela</i> (homófonos), <i>colher</i> (verbo)/<i>colher</i> (talher) (homógrafos), <i>são</i> (verbo, santo, sadio) (perfeitos).</li>
-<li><b>Parônimos</b>: parecidos, mas diferentes:</li>
+<li><b>Parônimos</b>: parecidos na grafia e na pronúncia, mas com sentidos diferentes. A tabela traz os pares que mais confundem (<i>cessão/sessão/seção</i> são homófonos; os demais, parônimos):</li>
 </ul>
 <div class="tbl"><table><tbody>
 <tr><td>eminente (ilustre) / iminente (prestes a ocorrer)</td><td>ratificar (confirmar) / retificar (corrigir)</td></tr>
@@ -229,7 +229,7 @@ EEAR.add({
 <ul>
 <li><b>Metáfora</b>: comparação implícita: <i>Meu coração é um balde despejado.</i></li>
 <li><b>Comparação</b>: com conectivo (como, tal qual): <i>Forte como um touro.</i></li>
-<li><b>Metonímia</b>: troca por relação de proximidade: autor pela obra (<i>li Machado</i>), parte pelo todo (<i>não tinha um teto</i>), continente pelo conteúdo (<i>bebeu um copo</i>), marca pelo produto (<i>comprei um gilete</i>).</li>
+<li><b>Metonímia</b>: troca por relação de proximidade: autor pela obra (<i>li Machado</i>), parte pelo todo (<i>não tinha um teto</i>), continente pelo conteúdo (<i>bebeu um copo</i>), marca pelo produto (<i>comprei uma gilete</i>).</li>
 <li><b>Catacrese</b>: metáfora já gasta, por falta de palavra própria: <i>pé da mesa, asa da xícara</i>.</li>
 <li><b>Sinestesia</b>: mistura de sentidos: <i>voz doce, cheiro áspero</i>.</li>
 <li><b>Antonomásia / perífrase</b>: nome por característica: <i>o Rei do Futebol, a Cidade Maravilhosa</i>.</li>
@@ -252,7 +252,7 @@ EEAR.add({
 <li><b>Polissíndeto</b>: repetição da conjunção: <i>E corre, e pula, e grita.</i> <b>Assíndeto</b>: ausência dela: <i>Cheguei, vi, venci.</i></li>
 <li><b>Anáfora</b>: repetição no início de versos ou frases.</li>
 <li><b>Hipérbato</b>: inversão da ordem: <i>Ouviram do Ipiranga as margens plácidas…</i></li>
-<li><b>Silepse</b>: concordância com a ideia: <i>A gente chegamos</i> (pessoa); <i>Os brasileiros somos otimistas</i> (pessoa); <i>Vossa Excelência está cansado</i> (gênero).</li>
+<li><b>Silepse</b>: concordância com a ideia: <i>A gente chegamos</i> (pessoa e número; fora da norma-padrão); <i>Os brasileiros somos otimistas</i> (pessoa); <i>Vossa Excelência está cansado</i> (gênero).</li>
 <li><b>Anacoluto</b>: termo solto, sem função na frase: <i>Eu, parece que não vou.</i></li>
 </ul>
 <h4>Sonoras</h4>
@@ -275,12 +275,12 @@ EEAR.add({
   q: [
     ['Em "Ele leu Machado de Assis nas férias", há', ['metáfora.', 'metonímia.', 'hipérbole.', 'eufemismo.'], 1, 'O autor está no lugar da obra: metonímia.'],
     ['A frase com paradoxo é', ['Ela é linda como uma flor.', 'Estou morrendo de fome.', 'É um contentamento descontente.', 'O vento sussurrava.'], 2, '"Contentamento descontente" funde ideias opostas numa só: paradoxo (oximoro). As outras: comparação, hipérbole, prosopopeia.'],
-    ['Assinale a alternativa em que o parônimo está corretamente empregado.', ['O juiz expediu um mandato de prisão.', 'A sessão de cinema começa às 20h.', 'O tráfico de veículos está intenso.', 'Ele infligiu as regras do trânsito.'], 1, 'Sessão = reunião, espetáculo. O certo seria mandado, tráfego e infringiu.'],
+    ['Assinale a alternativa em que não há troca indevida entre palavras homônimas ou parônimas.', ['O juiz expediu um mandato de prisão.', 'A sessão de cinema começa às 20h.', 'O tráfico de veículos está intenso.', 'Ele infligiu as regras do trânsito.'], 1, 'Sessão = reunião, espetáculo. O certo seria mandado, tráfego e infringiu.'],
     ['Em "Comprei uma gilete nova", a figura é', ['metonímia (marca pelo produto).', 'catacrese.', 'antítese.', 'sinestesia.'], 0, 'A marca está no lugar do produto (lâmina de barbear): metonímia.'],
     ['"Senti um cheiro doce no ar." A figura presente é', ['sinestesia.', 'hipérbole.', 'ironia.', 'anacoluto.'], 0, 'Mistura olfato (cheiro) e paladar (doce): sinestesia.'],
     ['A função da linguagem predominante em um verbete de dicionário é', ['emotiva.', 'fática.', 'metalinguística.', 'poética.'], 2, 'O dicionário usa a língua para explicar a própria língua: função metalinguística.'],
     ['"Ele nos deixou ontem", dito sobre alguém que morreu, é exemplo de', ['ironia.', 'eufemismo.', 'hipérbole.', 'pleonasmo.'], 1, 'Suaviza a ideia de morte: eufemismo.'],
-    ['Há pleonasmo vicioso em', ['Vi com meus próprios olhos.', 'Subi para cima da escada.', 'Ele chorou lágrimas amargas.', 'A mim, ninguém me engana.'], 1, '"Subir para cima" é redundância sem valor expressivo. As outras são pleonasmos de reforço, aceitos como recurso de estilo.'],
+    ['Há pleonasmo vicioso em', ['Vi com meus próprios olhos.', 'Subi para cima pela escada.', 'Ele chorou lágrimas amargas.', 'A mim, ninguém me engana.'], 1, '"Subir para cima" é redundância sem valor expressivo. As outras são pleonasmos de reforço, aceitos como recurso de estilo.'],
     ['"Os brasileiros somos apaixonados por futebol." Ocorre', ['silepse de pessoa.', 'silepse de gênero.', 'zeugma.', 'hipérbato.'], 0, 'O verbo concorda com a ideia de que o falante se inclui ("nós"): silepse de pessoa.'],
     ['Na frase "— Alô? Está me ouvindo?", predomina a função', ['referencial.', 'fática.', 'conativa.', 'poética.'], 1, 'Testa se o canal de comunicação está funcionando: função fática.']
   ],
